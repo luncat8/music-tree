@@ -16,3 +16,15 @@ then
 - what composition worth to learn as start to med level, so if know how to play this you can say i can play this genre
 
 
+## generation prompts
+
+per each music style search example of generation prompt if any available. typically on models site there are examples with various styles, maybe adopt to specific styles. or write new using skills.
+
+if models has different prompt style - write prompts file per model. so 1 file for StableAudio with all genres, 2nd for YE2...
+
+make system to store prompts them in .js
+make plan to implement how to load this js by https://github.com/luncat8/image-batch-generator-comfyui
+then i will give it to agent who work on that project
+
+think how results will be placed in this genres tree to easy listen and compare models generation results.
+
