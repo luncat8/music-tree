@@ -166,6 +166,10 @@ const genreProfile = {
 	listening() {
 		return this.piece('Landmark recording', this.genre.landmark) + this.piece('A piece to learn', this.genre.study);
 	},
+	generated() {
+		if (typeof atlasGenerated === 'undefined') return this.section('Generated takes', '<p>No generated takes loaded.</p>');
+		return atlasGenerated.render(this.genre);
+	},
 	reveal() {
 		if (!window.matchMedia('(max-width: 840px)').matches) return;
 		$('genre-name').focus({ preventScroll: true });

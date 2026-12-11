@@ -1,0 +1,182 @@
+// owns: YuE2 instrumental style prompts, one per genre
+// edit for: YuE2 wording and lyric placeholders
+const yue2Prompts = [
+	{
+		genre_id: 'blues', sample_id: 'main', lyrics: '',
+		style: 'English, Delta blues, instrumental, no vocals, acoustic guitar, slide guitar, harmonica, upright bass, raw intimate field recording, 92 BPM'
+	},
+	{
+		genre_id: 'jazz', sample_id: 'main', lyrics: '',
+		style: 'English, New Orleans jazz, instrumental, no vocals, trumpet, piano, upright bass, brushed drums, warm jazz-club recording, 120 BPM'
+	},
+	{
+		genre_id: 'swing', sample_id: 'main', lyrics: '',
+		style: 'English, swing big band, instrumental, no vocals, brass, saxophones, piano, walking upright bass, dance-hall energy, 144 BPM'
+	},
+	{
+		genre_id: 'bebop', sample_id: 'main', lyrics: '',
+		style: 'English, bebop jazz, instrumental, no vocals, alto saxophone, trumpet, piano, upright bass, fast angular small combo, 172 BPM'
+	},
+	{
+		genre_id: 'rhythm', sample_id: 'main', lyrics: '',
+		style: 'English, rhythm and blues, instrumental, no vocals, upright bass, drums, saxophone, electric guitar, boogie backbeat, 108 BPM'
+	},
+	{
+		genre_id: 'soul', sample_id: 'main', lyrics: '',
+		style: 'English, soul, instrumental, no vocals, electric piano, bass guitar, drums, horns, warm gospel-influenced groove, 82 BPM'
+	},
+	{
+		genre_id: 'funk', sample_id: 'main', lyrics: '',
+		style: 'English, funk, instrumental, no vocals, electric bass, electric guitar, drums, clavinet, tight pocket groove, 104 BPM'
+	},
+	{
+		genre_id: 'rock', sample_id: 'main', lyrics: '',
+		style: 'English, rock and roll, instrumental, no vocals, electric guitar, bass guitar, drums, piano, driving backbeat, 132 BPM'
+	},
+	{
+		genre_id: 'metal', sample_id: 'main', lyrics: '',
+		style: 'English, heavy metal, instrumental, no vocals, distorted electric guitar, bass guitar, drums, dark downtuned riff, 98 BPM'
+	},
+	{
+		genre_id: 'punk', sample_id: 'main', lyrics: '',
+		style: 'English, punk rock, instrumental, no vocals, electric guitar, bass guitar, drums, fast downstroke drive, 174 BPM'
+	},
+	{
+		genre_id: 'disco', sample_id: 'main', lyrics: '',
+		style: 'English, disco, instrumental, no vocals, electric bass, drums, strings, electric guitar, four-on-the-floor groove, 118 BPM'
+	},
+	{
+		genre_id: 'hiphop', sample_id: 'main', lyrics: '',
+		style: 'English, hip-hop, instrumental, no vocals, drum machine, sampler, turntables, electric bass, breakbeat loop, 96 BPM'
+	},
+	{
+		genre_id: 'fusion', sample_id: 'main', lyrics: '',
+		style: 'English, jazz fusion, instrumental, no vocals, electric piano, electric guitar, electric bass, drums, electric vamp, 128 BPM'
+	},
+	{
+		genre_id: 'altrock', sample_id: 'main', lyrics: '',
+		style: 'English, alternative rock, instrumental, no vocals, electric guitar, bass guitar, drums, keyboards, loud-quiet dynamics, 124 BPM'
+	},
+	{
+		genre_id: 'house', sample_id: 'main', lyrics: '',
+		style: 'English, house, instrumental, no vocals, drum machine, synthesizer, piano, sampler, offbeat club groove, 122 BPM'
+	},
+	{
+		genre_id: 'techno', sample_id: 'main', lyrics: '',
+		style: 'English, techno, instrumental, no vocals, drum machine, synthesizer, sequencer, sampler, sequenced pulse, 132 BPM'
+	},
+	{
+		genre_id: 'dnb', sample_id: 'main', lyrics: '',
+		style: 'English, drum and bass, instrumental, no vocals, sampler, synthesizer, sequencer, drum machine, chopped break and sub-bass, 172 BPM'
+	},
+	{
+		genre_id: 'grunge', sample_id: 'main', lyrics: '',
+		style: 'English, grunge, instrumental, no vocals, fuzz electric guitar, bass guitar, drums, murky loud-quiet riff, 112 BPM'
+	},
+	{
+		genre_id: 'hardcore', sample_id: 'main', lyrics: '',
+		style: 'English, breakbeat hardcore, instrumental, no vocals, sampler, synthesizer, drum machine, piano, rave stabs, 148 BPM'
+	},
+	{
+		genre_id: 'jungle', sample_id: 'main', lyrics: '',
+		style: 'English, jungle, instrumental, no vocals, sampler, synthesizer, sequencer, turntables, sliced break and dub bass, 160 BPM'
+	},
+	{
+		genre_id: 'ska', sample_id: 'main', lyrics: '',
+		style: 'English, ska, instrumental, no vocals, acoustic guitar, upright bass, drums, horns, offbeat skank, 128 BPM'
+	},
+	{
+		genre_id: 'rocksteady', sample_id: 'main', lyrics: '',
+		style: 'English, rocksteady, instrumental, no vocals, electric bass, electric guitar, drums, piano, melodic bass groove, 84 BPM'
+	},
+	{
+		genre_id: 'reggae', sample_id: 'main', lyrics: '',
+		style: 'English, reggae, instrumental, no vocals, electric bass, drums, electric guitar, organ, one-drop groove, 76 BPM'
+	},
+	{
+		genre_id: 'dub', sample_id: 'main', lyrics: '',
+		style: 'English, dub, instrumental, no vocals, electric bass, drums, electric guitar, tape echo, spacious echo mix, 76 BPM'
+	},
+	{
+		genre_id: 'motown', sample_id: 'main', lyrics: '',
+		style: 'English, Motown soul, instrumental, no vocals, bass guitar, drums, tambourine, piano, bright melodic groove, 124 BPM'
+	},
+	{
+		genre_id: 'psyc', sample_id: 'main', lyrics: '',
+		style: 'English, psychedelic rock, instrumental, no vocals, electric guitar, bass guitar, drums, keyboards, modal drone and feedback, 108 BPM'
+	},
+	{
+		genre_id: 'prog', sample_id: 'main', lyrics: '',
+		style: 'English, progressive rock, instrumental, no vocals, keyboards, electric guitar, bass guitar, drums, odd-meter theme, 126 BPM'
+	},
+	{
+		genre_id: 'dnb_pop', sample_id: 'main', lyrics: '',
+		style: 'English, atmospheric drum and bass, instrumental, no vocals, sampler, synthesizer, sequencer, piano, spacious atmospheric break, 174 BPM'
+	},
+	{
+		genre_id: 'triphop', sample_id: 'main', lyrics: '',
+		style: 'English, trip-hop, instrumental, no vocals, sampler, drums, piano, electric bass, dusty slow loop, 88 BPM'
+	},
+	{
+		genre_id: 'dancehall', sample_id: 'main', lyrics: '',
+		style: 'English, dancehall, instrumental, no vocals, drums, electric bass, drum machine, synthesizer, riddim bounce, 102 BPM'
+	},
+	{
+		genre_id: 'milrock', sample_id: 'main', lyrics: '',
+		style: 'English, math rock, instrumental, no vocals, electric guitar, bass guitar, drums, odd-grouping riff, 136 BPM'
+	},
+	{
+		genre_id: 'mento', sample_id: 'main', lyrics: '',
+		style: 'English, mento, instrumental, no vocals, banjo, acoustic guitar, rumba box, percussion, acoustic dance pulse, 104 BPM'
+	},
+	{
+		genre_id: 'country', sample_id: 'main', lyrics: '',
+		style: 'English, country, instrumental, no vocals, acoustic guitar, fiddle, banjo, harmonica, alternating bass strum, 100 BPM'
+	},
+	{
+		genre_id: 'bluegrass', sample_id: 'main', lyrics: '',
+		style: 'English, bluegrass, instrumental, no vocals, banjo, mandolin, fiddle, acoustic guitar, fast rolling breaks, 152 BPM'
+	},
+	{
+		genre_id: 'son', sample_id: 'main', lyrics: '',
+		style: 'English, son cubano, instrumental, no vocals, tres guitar, bongos, claves, trumpet, son clave groove, 96 BPM'
+	},
+	{
+		genre_id: 'salsa', sample_id: 'main', lyrics: '',
+		style: 'English, salsa, instrumental, no vocals, piano, congas, horns, claves, montuno groove, 112 BPM'
+	},
+	{
+		genre_id: 'honkytonk', sample_id: 'main', lyrics: '',
+		style: 'English, honky-tonk, instrumental, no vocals, electric guitar, upright bass, drums, piano, two-beat shuffle, 116 BPM'
+	},
+	{
+		genre_id: 'outlaw', sample_id: 'main', lyrics: '',
+		style: 'English, outlaw country, instrumental, no vocals, electric guitar, bass guitar, drums, fiddle, loose backbeat, 104 BPM'
+	},
+	{
+		genre_id: 'countryrock', sample_id: 'main', lyrics: '',
+		style: 'English, country rock, instrumental, no vocals, electric guitar, bass guitar, drums, pedal steel guitar, twang backbeat, 112 BPM'
+	},
+	{
+		genre_id: 'altcountry', sample_id: 'main', lyrics: '',
+		style: 'English, alternative country, instrumental, no vocals, electric guitar, bass guitar, drums, acoustic guitar, roots indie groove, 96 BPM'
+	},
+	{
+		genre_id: 'danzon', sample_id: 'main', lyrics: '',
+		style: 'English, danzón, instrumental, no vocals, flute, violin, timbales, piano, charanga ballroom groove, 96 BPM'
+	},
+	{
+		genre_id: 'mambo', sample_id: 'main', lyrics: '',
+		style: 'English, mambo, instrumental, no vocals, piano, timbales, brass, saxophones, syncopated riff, 120 BPM'
+	},
+	{
+		genre_id: 'chachacha', sample_id: 'main', lyrics: '',
+		style: 'English, cha-cha-chá, instrumental, no vocals, violin, flute, güiro, piano, triple-step groove, 112 BPM'
+	},
+	{
+		genre_id: 'chicagoblues', sample_id: 'main', lyrics: '',
+		style: 'English, Chicago blues, instrumental, no vocals, electric guitar, harmonica, drums, upright bass, amplified stop-time groove, 96 BPM'
+	}
+];
+
+if (typeof module !== 'undefined' && module.exports) module.exports = yue2Prompts;

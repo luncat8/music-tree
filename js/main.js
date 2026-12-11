@@ -23,6 +23,7 @@ function bootAtlas() {
 	genreCatalog.publish();
 	genreProfile.init(genreCatalog, selectAtlasGenre, () => atlasAudio.toggle(root.genre.id, genreProfile.bpm), () => lineageMap.focus(), () => atlasAudio.stop());
 	atlasAudio.init(state => genreProfile.transport(state));
+	atlasGenerated.init(genreCatalog, generationPrompts);
 	lineageMap.init(genreCatalog, selectAtlasGenre);
 	atlasLibrary.init(genreCatalog, jumpToAtlasGenre, () => atlasAudio.stop());
 	selectAtlasGenre('jazz');

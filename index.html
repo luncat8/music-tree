@@ -88,7 +88,7 @@
 					<h3 id="genre-name" tabindex="-1" aria-live="polite">Jazz</h3>
 					<div class="head-meta"><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span id="genre-date"></span></span><span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span id="genre-place"></span></span></div>
 				</div>
-				<div class="profile-tabs" role="tablist" aria-label="Genre details"><button id="tab-overview" type="button" role="tab" aria-selected="true" aria-controls="profile-page" data-tab="overview">Overview</button><button id="tab-sound" type="button" role="tab" aria-selected="false" aria-controls="profile-page" data-tab="sound" tabindex="-1">Sound</button><button id="tab-listening" type="button" role="tab" aria-selected="false" aria-controls="profile-page" data-tab="listening" tabindex="-1">Listening</button></div>
+				<div class="profile-tabs" role="tablist" aria-label="Genre details"><button id="tab-overview" type="button" role="tab" aria-selected="true" aria-controls="profile-page" data-tab="overview">Overview</button><button id="tab-sound" type="button" role="tab" aria-selected="false" aria-controls="profile-page" data-tab="sound" tabindex="-1">Sound</button><button id="tab-listening" type="button" role="tab" aria-selected="false" aria-controls="profile-page" data-tab="listening" tabindex="-1">Listening</button><button id="tab-generated" type="button" role="tab" aria-selected="false" aria-controls="profile-page" data-tab="generated" tabindex="-1">Generated</button></div>
 				<div class="profile-page" id="profile-page" role="tabpanel" aria-labelledby="tab-overview" tabindex="0"></div>
 				<div class="player-well"><label class="practice-tempo"><input id="practice-tempo" type="checkbox"> Practice at ¾ speed</label><button class="pattern-player" id="pattern-toggle" type="button" aria-pressed="false"><span class="play-disc"><svg class="icon"><use id="play-symbol" href="#i-play"/></svg></span><span class="player-type"><strong id="play-label">Play pattern</strong><span class="player-meta" id="play-meta"></span></span><svg class="player-wave" id="player-wave" viewBox="0 0 83 28" aria-hidden="true"></svg></button></div>
 			</section>
@@ -109,7 +109,7 @@
 		<div class="guide-top"><span class="eyebrow"><span class="signal-dash"></span>FIELD NOTES / 01</span><button type="button" class="icon-button" aria-label="Close guide" data-dismiss><svg class="icon"><use href="#i-close"/></svg></button></div>
 		<h2 id="guide-title">Reading the tree<span class="title-stop">.</span></h2>
 		<p>Start with Blues, Jazz, Mento, Country, Son cubano, or Danzón. Trace Kingston’s route from mento to dub, compare Country branches, or explore how Cuban son and danzón shaped different dance styles. A solid line traces one lineage, not a genre’s only roots; dashed arrows show other influences. Columns show lineage depth, not a timeline.</p>
-		<dl class="guide-steps"><div><dt>01 / Explore</dt><dd>Select a node to read its file. The tab you choose stays open when you select another genre. Follow “Also shaped by” back to influences or “Led to” to see what came next. Filter by branch, drag to see more columns, or scroll to zoom. Fit shows the whole map.</dd></div><div><dt>02 / Listen</dt><dd>Play a short, synthesized study of the selected style. Sound shows the kick and snare pattern and the instruments; Listening pairs a landmark recording with a piece to learn.</dd></div><div><dt>03 / Find</dt><dd>Press <kbd>/</kbd> to search by name, instrument, artist or place. Use the arrow keys and Enter to open a result, or browse the genre index.</dd></div></dl>
+		<dl class="guide-steps"><div><dt>01 / Explore</dt><dd>Select a node to read its file. The tab you choose stays open when you select another genre. Follow “Also shaped by” back to influences or “Led to” to see what came next. Filter by branch, drag to see more columns, or scroll to zoom. Fit shows the whole map.</dd></div><div><dt>02 / Listen</dt><dd>Play a short, synthesized study of the selected style. Sound shows the kick and snare pattern and the instruments; Listening pairs a landmark recording with a piece to learn; Generated compares model takes for the same genre.</dd></div><div><dt>03 / Find</dt><dd>Press <kbd>/</kbd> to search by name, instrument, artist or place. Use the arrow keys and Enter to open a result, or browse the genre index.</dd></div></dl>
 		<p class="guide-note">Dates are approximate. Patterns are original studies, not excerpts from the recordings. Reference links open Wikipedia in a new tab when online.</p>
 	</dialog>
 	<noscript><p class="noscript">Enable JavaScript to explore the genre map and play its patterns.</p></noscript>
@@ -123,6 +123,11 @@
 	<script src="js/lineages/country.js"></script>
 	<script src="js/lineages/afrocuban.js"></script>
 	<script src="js/audio.js"></script>
+	<script src="js/prompts/stable-audio.js"></script>
+	<script src="js/prompts/yue2.js"></script>
+	<script src="js/prompts.js"></script>
+	<script src="generated/index.js"></script>
+	<script src="js/generated.js"></script>
 	<script src="js/map.js"></script>
 	<script src="js/profile.js"></script>
 	<script src="js/library.js"></script>
