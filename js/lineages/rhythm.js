@@ -133,6 +133,54 @@ const rhythmLineage = [
 		traits: ['Atmospheric', 'Sampled'],
 		landmark: { title: 'Roads', wiki: 'Roads_(Portishead_song)', artist: 'Portishead', artistWiki: 'Portishead', year: '1994', note: 'Listen for the organ and the bass under a voice that keeps almost breaking, with very little drumming.' },
 		study: { title: 'Hell Is Round the Corner', wiki: 'Hell_Is_Round_the_Corner', artist: 'Tricky', artistWiki: 'Tricky_(musician)', year: '1995', note: 'Find the one-bar loop first, then count how long it repeats before anything new arrives.' }
+	},
+	{
+		file: 45, id: 'acidhouse', name: 'Acid house', short: 'Acid', aliases: ['acid'], wiki: 'Acid_house', parent: 'house', family: 'rhythm', date: 'Mid-1980s–late 1980s', place: 'Chicago, US, then United Kingdom',
+		influences: [],
+		shift: 'Acid house kept Chicago house’s machine pulse but placed the squelching, resonant bass sequence of the Roland TB-303 at the center. Small changes in accent and filter movement turn a short loop into the arrangement.',
+		core: ['Drum machine', 'Synthesizer', 'Sequencer'], optional: ['Sampler', 'Keys', 'Turntables'],
+		techniques: ['303-style bass sequencing', 'Resonant filter sweeps', 'Four-on-the-floor'], traits: ['Electronic', 'Repetitive', 'Rave music'],
+		landmark: { title: 'Acid Tracks', wiki: 'Acid_Tracks', artist: 'Phuture', artistWiki: 'Phuture', year: '1987', note: 'Listen for the repeating 303 line; accents and filter movement create the track’s motion.' },
+		study: { title: 'We Call It Acieed', artist: 'D-Mob', year: '1988', note: 'Follow the squelchy bass hook through the kick-and-clap pulse, then hear how filtering changes the pattern without changing its notes.' }
+	},
+	{
+		file: 46, id: 'deephouse', name: 'Deep house', wiki: 'Deep_house', parent: 'house', family: 'rhythm', date: 'Late 1980s', place: 'Chicago, US',
+		influences: [
+			['jazz', 'Jazz harmony and spacious electric-keyboard voicings informed deep house’s warmer chord language.'],
+			['soul', 'Soul’s intimate vocal and keyboard arrangements helped shape deep house’s rounded, human feel.']
+		],
+		shift: 'Deep house softened Chicago house’s harder machine edge with round bass, extended jazz- and soul-colored chords, and more space between the parts. The groove stays steady while small timbral changes do the work of a large build.',
+		core: ['Drum machine', 'Electric bass', 'Keys'], optional: ['Synthesizer', 'Sampler', 'Turntables'],
+		techniques: ['Four-on-the-floor', 'Extended chord voicings', 'Long-form layering'], traits: ['Soul-influenced', 'Atmospheric', 'Club music'],
+		landmark: { title: 'Can You Feel It', wiki: 'Can_You_Feel_It_(Larry_Heard_song)', artist: 'Mr. Fingers', artistWiki: 'Larry_Heard', year: '1986', note: 'Listen for how a warm, repeating chord and bass figure can hold attention without a busy melody.' },
+		study: { title: 'The Whistle Song', artist: 'Frankie Knuckles', artistWiki: 'Frankie_Knuckles', year: '1991', note: 'Follow the repeated keyboard figure and the patient changes in texture across the steady club pulse.' }
+	},
+	{
+		file: 47, id: 'ukgarage', name: 'UK garage', short: 'UKG', aliases: ['UKG', 'UK garage music'], wiki: 'UK_garage', parent: 'house', family: 'rhythm', date: 'Late 1990s', place: 'London, United Kingdom',
+		influences: [['dancehall', 'Jamaican sound-system bass and dancehall riddims fed into parts of the UK garage scene.']],
+		shift: 'UK garage emerged as London DJs and producers reshaped US garage house for British clubs. Shuffled hats, clipped keyboard chords and elastic bass give the groove a skipping swing; later 2-step variants loosen the kick further.',
+		core: ['Drum machine', 'Synthesizer', 'Sampler'], optional: ['Keys', 'Turntables', 'Voice', 'Electric bass'],
+		techniques: ['Shuffled sixteenths', 'Syncopated bass', 'Garage-house swing'], traits: ['Club music', 'Swinging', 'Bass-led'],
+		landmark: { title: 'RipGroove', artist: 'Double 99', year: '1997', note: 'Hear the clipped vocal samples and swung rhythm around the heavy bass line.' },
+		study: { title: 'Re-Rewind', artist: 'Artful Dodger', ensemble: 'featuring Craig David', year: '1999', note: 'Tap the steady pulse, then count how the kick and keyboard accents skip around it.' }
+	},
+	{
+		file: 48, id: 'twostep', name: '2-step garage', short: '2-step', aliases: ['2-step', 'two-step garage', 'two step garage', '2 step garage'], wiki: '2-step_garage', parent: 'ukgarage', family: 'rhythm', date: 'Late 1990s', place: 'United Kingdom',
+		influences: [],
+		shift: '2-step garage pulled the kick away from a steady four-on-the-floor grid. Syncopated kick placements, a firm clap backbeat and shuffling hi-hats make the groove lilt around deep bass, leaving deliberate gaps for a vocal or short keyboard hook.',
+		core: ['Drum machine', 'Synthesizer', 'Sampler'], optional: ['Keys', 'Electric bass', 'Voice', 'Turntables'],
+		techniques: ['Syncopated kick placement', 'Shuffled subdivision', 'Sub-bass drops'], traits: ['Club music', 'Broken beat', 'Bass-heavy'],
+		landmark: { title: 'Flowers', artist: 'Sweet Female Attitude', year: '2000', note: 'Listen for the two-step shuffle: the snare stays clear while the kick sidesteps the regular house pulse.' },
+		study: { title: 'Movin’ Too Fast', artist: 'Artful Dodger', ensemble: 'featuring Romina Johnson', year: '1999', note: 'Clap beats two and four, then place the bass and kick in the skipped spaces between them.' }
+	},
+	{
+		file: 49, id: 'trance', name: 'Trance', aliases: ['trance music'], wiki: 'Trance_music', parent: 'techno', family: 'rhythm', date: 'Early 1990s', place: 'Germany and the United Kingdom',
+		influences: [['house', 'House supplied early trance with a steady dance pulse and long, DJ-friendly club arrangements.']],
+		shift: 'Trance extended techno and house’s club pulse with repeating arpeggios, sustained harmony and gradual changes in texture. The slow build and release become part of the composition, rather than a quick verse-and-chorus cycle.',
+		core: ['Drum machine', 'Synthesizer', 'Sequencer'], optional: ['Keys', 'Sampler', 'Electric bass'],
+		techniques: ['Arpeggiated ostinato', 'Filter build', 'Offbeat bass'], traits: ['Electronic', 'Melodic', 'Build and release'],
+		landmark: { title: 'Café del Mar', artist: 'Energy 52', artistWiki: 'Energy_52', year: '1993', note: 'Listen for the repeating minor-key motif as the surrounding layers slowly widen.' },
+		study: { title: 'For an Angel', artist: 'Paul van Dyk', artistWiki: 'Paul_van_Dyk', year: '1994', note: 'Learn the arpeggiated hook first, then add the sustained chords without losing the steady kick pulse.' }
 	}
 ];
 

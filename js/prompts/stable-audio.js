@@ -176,6 +176,26 @@ const stableAudioPrompts = [
 	{
 		genre_id: 'chicagoblues', sample_id: 'main', seconds: 30, steps: 8,
 		text: 'TrackType: Music, VocalType: Instrumental, Genre: Chicago blues, Genre: Blues, Instruments: Electric guitar, Harmonica, Drums, Upright bass, Piano. A 1940s Chicago blues shuffle at 96 BPM. Amplified guitar and harmonica trade short answers over bass and drums with stop-time gaps. Ends on an answer hit. Length: 30 seconds'
+	},
+	{
+		genre_id: 'acidhouse', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Acid house, Genre: House, Instruments: Drum machine, Synthesizer, Sequencer. A lean Chicago acid-house loop at 124 BPM. A four-on-the-floor kick locks to a squelchy 303-style bass sequence with sliding notes, accented rests and a resonant filter that opens gradually. Sparse claps and bright offbeat hats mark the groove; keep the loop hypnotic and end with a clean beat cut. Length: 30 seconds'
+	},
+	{
+		genre_id: 'deephouse', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Deep house, Genre: House, Instruments: Drum machine, Electric bass, Electric piano, Synthesizer. A late-night Chicago deep-house groove at 118 BPM. A soft four-on-the-floor kick supports rounded syncopated bass, warm seventh-chord electric piano and a filtered pad that drifts in and out. Let small changes in tone deepen the patient loop instead of building to a large drop. End while the groove is still moving. Length: 30 seconds'
+	},
+	{
+		genre_id: 'ukgarage', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: UK garage, Genre: House, Instruments: Drum machine, Synthesizer, Electric bass, Electric piano. A late-1990s London UK-garage groove at 132 BPM. Shuffled hi-hats and a clipped clap ride above a buoyant, syncopated kick; deep sub-bass answers bright piano and organ stabs. Keep the swing loose, the low end tight and the phrases short, like a DJ-ready two-bar loop. End with a full-groove stop. Length: 30 seconds'
+	},
+	{
+		genre_id: 'twostep', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: 2-step garage, Genre: UK garage, Instruments: Drum machine, Synthesizer, Electric bass, Sampler. A late-1990s British 2-step garage groove at 132 BPM. Syncopated kicks skip across a crisp clap on beats two and four, with shuffled hats and deep sub-bass; a sparse electric-piano phrase answers only in the gaps. Preserve the swung, broken pulse instead of a continuous four-on-the-floor kick. End on a clipped downbeat. Length: 30 seconds'
+	},
+	{
+		genre_id: 'trance', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Trance, Genre: Techno, Instruments: Drum machine, Synthesizer, Sequencer, Electric bass. An early-1990s European trance progression at 132 BPM. A firm four-on-the-floor kick and pulsing offbeat bass anchor a repeating arpeggiated synth figure beneath a wide minor-key pad. Over a 16-bar rise, open the filter and add layers gradually, then return to the hook without a sudden festival-style drop. End on a held chord. Length: 30 seconds'
 	}
 ];
 

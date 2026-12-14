@@ -290,6 +290,43 @@ const patternScores = {
 		lead: [72, 0, 74, 76, 0, 77, 76, 0, 74, 0, 72, 69, 0, 71, 72, 0],
 		bass: [36, 0, 0, 0, 43, 0, 0, 0, 41, 0, 0, 0, 43, 0, 0, 0],
 		chords: [[0, .5, 60, 64, 67], [2, .5, 60, 64, 67], [4, .5, 60, 65, 69], [6, .5, 59, 62, 67]]
+	},
+	acidhouse: {
+		name: 'Resonant bass pulse', bpm: 124, swing: false, voice: 'square', drums: floorDrums,
+		guide: 'A steady four-on-the-floor kick anchors a repeating low line with accents and rests. The square-wave lead only sketches a resonant 303 contour; filter movement is suggested, not synthesized.',
+		lead: [52, 55, 58, 55, 52, 0, 58, 60, 52, 55, 58, 62, 60, 58, 55, 0],
+		bass: [28, 0, 28, 0, 31, 0, 28, 0, 28, 0, 33, 0, 31, 0, 28, 0],
+		chords: [[1.5, .18, 55, 62], [5.5, .18, 57, 64]]
+	},
+	deephouse: {
+		name: 'Warm seventh-chord loop', bpm: 118, swing: false, voice: 'triangle', drums: floorDrums,
+		guide: 'A four-on-the-floor kick holds a rounded, lightly syncopated bass groove beneath warm seventh chords. Short upper notes land in the gaps; small changes keep the loop deep without a large build.',
+		lead: [0, 69, 0, 72, 74, 0, 72, 0, 0, 67, 0, 71, 72, 0, 69, 0],
+		bass: [38, 0, 45, 0, 41, 0, 48, 0, 38, 0, 45, 0, 43, 0, 50, 0],
+		chords: [[0, 1.7, 50, 53, 57, 60], [2, .7, 53, 57, 60, 64], [4, 1.7, 48, 52, 55, 59], [6, .7, 53, 57, 60, 64]]
+	},
+	ukgarage: {
+		name: 'Garage shuffle', bpm: 132, swing: true, voice: 'triangle',
+		drums: { kicks: [0, 1.5, 2, 4, 5.5, 6], snares: [1, 3, 5, 7] },
+		guide: 'The kick skips between quarter-note positions while the snare holds a clear backbeat. Swung offbeat notes and short chord stabs suggest the shuffled garage feel in a compact two-bar sketch.',
+		lead: [0, 67, 0, 70, 72, 0, 70, 0, 0, 65, 0, 69, 70, 0, 67, 0],
+		bass: [36, 0, 0, 43, 0, 36, 0, 41, 36, 0, 0, 45, 0, 38, 0, 43],
+		chords: [[.5, .24, 60, 64, 67], [2.5, .2, 62, 65, 69], [4.5, .24, 60, 64, 67], [6.5, .2, 62, 65, 69]]
+	},
+	twostep: {
+		name: 'Skipped-kick shuffle', bpm: 132, swing: true, voice: 'triangle',
+		drums: { kicks: [0, 2.5, 4.5, 6.5], snares: [1, 3, 5, 7] },
+		guide: 'The snare keeps beats two and four while the kick skips across the grid, giving the loop a broken, half-time lilt. The sparse chord answers leave the bass and gaps in the beat exposed.',
+		lead: [0, 0, 67, 0, 0, 70, 0, 0, 0, 65, 0, 0, 69, 0, 67, 0],
+		bass: [36, 0, 0, 43, 0, 0, 41, 0, 38, 0, 0, 45, 0, 0, 43, 0],
+		chords: [[1.5, .18, 60, 64, 67], [3.5, .18, 62, 65, 69], [5.5, .18, 60, 64, 67], [7.5, .18, 62, 65, 69]]
+	},
+	trance: {
+		name: 'Arpeggio and lift', bpm: 132, swing: false, voice: 'sawtooth', drums: floorDrums,
+		guide: 'A four-on-the-floor kick anchors a repeating minor-key arpeggio beneath a sustained pad chord. This two-bar study sketches trance’s melodic pulse; it does not try to reproduce a long filter build.',
+		lead: [62, 65, 69, 65, 62, 65, 69, 72, 62, 65, 69, 65, 64, 67, 71, 74],
+		bass: [38, 0, 38, 0, 38, 0, 38, 0, 36, 0, 36, 0, 43, 0, 43, 0],
+		chords: [[0, 3.8, 50, 53, 57, 62], [4, 3.8, 48, 52, 55, 60]]
 	}
 };
 

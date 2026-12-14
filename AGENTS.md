@@ -2,23 +2,12 @@
 
 ## style
 
-- use a single tab indentation. LF end.
-const $ = id => document.getElementById(id);
-
-- avoid deep nesting of braces { } and long if-else.
-- flatten with early returns, helper functions, or flat data tables.
-
-- avoid duplication of code.
-
-- avoid allocations in the hot path (per-frame loop, sim, render).
-- no new {}, [], object literals, closures, or string concat in the frame loop.
-- reuse preallocated buffers / typed arrays / scratch objects.
-- allocate once at setup, mutate in place per frame.
-- these are not strict rules, use best.
-
-- comments say why and decisions only. what-code-does belongs in names.
-- 0-2 comments per function is normal. 3+ usually means names or structure are wrong — rename or restructure, don't comment.
-- no banners, no commented-out code, no TODOs in code — that goes to plan or findings instead.
+- use one tab for indentation; LF line endings.
+- avoid deep nesting and long if-else chains; flatten with early returns, helpers or flat tables.
+- avoid duplication.
+- keep hot-path allocations out: preallocate buffers and scratch objects; mutate them in place. No new arrays, objects, closures or string concatenation per frame. These are guidelines; use judgment.
+- comments explain decisions, not actions. 0–2 per function is normal; restructure instead of stacking comments.
+- no banners, commented-out code or TODOs in code; put deferred work in plans or findings.
 
 good:
 	// 2x step: halves samples, still >60fps (plan 0.2.1, log 11-02)
@@ -26,7 +15,7 @@ not good:
 	// increment i
 	// loop over items
 
-- no legacy support, no old versions, no outdated browsers, no leftovers and no over protecting from unreal edge cases. we need clean architecture.
+- no legacy support, outdated browsers, leftovers or protection for unreal edge cases; keep architecture clean.
 
 good:
 obj.action(obj.data)
@@ -66,12 +55,12 @@ getObj().data().action()
 	js/map.js — node layout, branch and influence links, filter and camera.
 	js/profile.js — genre file, lineage links, reference links, rhythm grid and transport display.
 	js/audio.js — two-bar studies, Web Audio scheduling and cancellation.
-	js/prompts/*.js — generation prompts, one file per audio model, all 44 genres.
+	js/prompts/*.js — generation prompts, one file per audio model, all 49 genres.
 	js/prompts.js, js/generated.js — prompt composer and Generated tab.
 	generated/index.js — collected takes index, written by tools/build-generated-index.cjs.
 	js/library.js — page navigation, index, keyboard search and field guide.
 	styles/atlas.css, explorer.css, library.css — page shell, workspace and browsing respectively.
-	experiments/*.test.cjs — offline asset, graph, lineage split, reference link, transport and integration checks.
+	experiments/*.test.cjs — offline assets, graph, lineage, map geometry, references, studies, prompts and integration checks.
 	tools/*.cjs — prompt export and take index builder, never loaded by the page.
 	plan-deferred.md — deferred and low-priority feature directions.
 - new code goes to its owner, never appended "because the file is already there". no owner exists -> new file + header + map entry.
@@ -143,10 +132,10 @@ getObj().data().action()
 
 ## current workstream
 
-- The atlas follows 44 genres from six starting points: Blues, Jazz, Mento, Country, Son cubano and Danzón. Each branch filter keeps the selected family and its primary ancestors. Profile tabs stay selected across genre changes. Sound diagrams each study’s kicks and snares. Genre plates are deferred and instrument imagery is low priority (`plan-deferred.md`). Preserve keyboard-accessible nodes, local runtime assets and gesture-initiated audio.
-- `node --test experiments/*.test.cjs` checks assets, graph integrity, lineage completeness and numbering, camera bounds, reference links, studies, rhythm grids, cancellation and script integration.
+- The atlas follows 49 genres from six starting points: Blues, Jazz, Mento, Country, Son cubano and Danzón. House and Techno branch into Acid House, Deep House, UK Garage, 2-step Garage and Trance. Each filter keeps its family and primary ancestors; tabs persist across genres, and sound diagrams show each study’s kicks and snares. Genre plates are deferred and instrument imagery is low priority (`plan-deferred.md`). Preserve keyboard access, local assets and gesture-initiated audio.
+- `node --test experiments/*.test.cjs` checks offline assets, graph and lineage integrity, archive numbering, references, studies, rhythm grids, prompt coverage and integration.
 - Records live in `js/lineages/*.js`, one per family, each carrying its `file` slot. Append a branch there; `js/catalog.js` only composes and never holds records.
-- Prompts live per model in `js/prompts/`: Stable Audio tagged prose with `Length: N seconds` matching `seconds`, YuE2 a language-first comma style with `instrumental, no vocals` and empty lyrics, ACE Music Flash an instrumental caption with empty lyrics and `duration` seconds. All cover all 44 ids at study BPM; `js/prompts.js` composes, `tools/export-generation-prompts.cjs` exports generator packs, null rows stay tolerated.
+- Prompts live per model in `js/prompts/`: Stable Audio tagged prose with `Length: N seconds` matching `seconds`, YuE2 language-first comma style with `instrumental, no vocals` and empty lyrics, ACE Music Flash instrumental captions with empty lyrics and `duration` seconds. All cover 49 ids at study BPM; `js/prompts.js` composes, `tools/export-generation-prompts.cjs` exports packs, and null rows stay tolerated.
 - Takes arrive in `generated/<NNN>-<id>/<model>/<sample>/take-N.ext` (audio git-ignored, index from `tools/build-generated-index.cjs --src <dir>`); the Generated tab keeps the model fixed across genres and pairs take 1 across models.
 - Map columns and headings derive from catalog depth. Cards fit the column gaps and row spacing; a long label shrinks to its card rather than wrapping, so card height stays fixed. Keep camera viewport bounds separate from the minimum-width plane so new columns stay readable.
 

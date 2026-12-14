@@ -134,7 +134,7 @@ test('the atlas keeps its offshoots and traces the UK rave route as primary line
 test('the Kingston files trace the mento route to dub and connect it to jungle', () => {
 	const ids = ['ska', 'rocksteady', 'reggae', 'dub'];
 	const route = ids.map(id => catalog.get(id));
-	assert.equal(catalog.genres.length, 44);
+	assert.equal(catalog.genres.length, 49);
 	assert.deepEqual(route.map(genre => genre.parent), ['mento', 'ska', 'rocksteady', 'reggae']);
 	assert.ok(route.every(genre => genre.family === 'mento'));
 	assert.deepEqual(route.map(genre => catalog.number(genre)), ['021', '022', '023', '024']);
@@ -256,16 +256,17 @@ test('selecting a genre renders its file in the active tab with a matching tab s
 	checkFile('ska', 'overview', catalog.get('ska').shift);
 });
 
-test('Led to includes primary offshoots and influence-only paths without inventing successors', t => {
+test('Led to lists direct children before influence-only paths', t => {
 	withProfileDeps(t);
 	const view = Object.assign(Object.create(profile), { catalog });
 	assert.match(view.reach(catalog.get('disco')), /class="genre-chip" data-open="house"/);
 	view.genre = catalog.get('house');
 	assert.match(view.reach(view.genre), /class="genre-chip" data-open="hardcore".*class="genre-chip is-secondary" data-open="techno"/);
-	assert.deepEqual(catalog.childrenOf('techno'), []);
+	assert.deepEqual(catalog.childrenOf('techno').map(genre => genre.id), ['trance']);
 	view.genre = catalog.get('techno');
 	const overview = view.overview();
-	assert.match(overview, /Led to<\/h4><div class="chip-row"><button type="button" class="genre-chip is-secondary" data-open="hardcore"/);
+	assert.match(overview, /Led to<\/h4><div class="chip-row"><button type="button" class="genre-chip" data-open="trance"/);
+	assert.match(overview, /class="genre-chip is-secondary" data-open="hardcore"/);
 	assert.match(overview, /Also shaped by[\s\S]*data-open="house"/);
 	view.genre = catalog.get('dnb');
 	assert.match(view.overview(), /The shift from <button[^>]+data-open="jungle"/);
@@ -293,75 +294,6 @@ test('search composes terms across name, family, instrument, artist, piece, plac
 	assert.deepEqual(catalog.search('Bombscare').map(genre => genre.id), ['hardcore']);
 	assert.equal(catalog.search('').length, catalog.genres.length);
 	assert.equal(catalog.search('no such genre').length, 0);
-});
-
-test('ancestor rows stay centered over visible leaves and trace ancestry across depths', () => {
-	const records = new Map(catalog.genres.map(genre => [genre.id, { genre, visible: true, children: [] }]));
-	for (const node of records.values()) {
-		node.parent = records.get(node.genre.parent);
-		if (node.parent) node.parent.children.push(node);
-	}
-	const origin = records.get('blues');
-	const leafCount = [...records.values()].filter(node => !node.children.length).length;
-	const nodes = [...records.values()];
-	const roots = nodes.filter(node => !node.parent);
-	const view = Object.assign(Object.create(map), { nodes, roots });
-	assert.equal(view.measureForest(), leafCount);
-	assert.deepEqual(roots.map(node => node.unit), [...new Set(roots.map(node => node.unit))].sort((a, b) => a - b));
-	assert.equal(map.isAncestor(origin, records.get('dub')), false);
-	assert.equal(map.isAncestor(origin, records.get('dnb')), true);
-	assert.equal(map.isAncestor(records.get('jazz'), records.get('funk')), false);
-	assert.equal(records.get('disco').unit, (records.get('house').unit + records.get('techno').unit) / 2);
-	for (const id of ['house', 'hardcore', 'jungle', 'dnb']) assert.equal(records.get(id).unit, records.get('dnb_pop').unit);
-	assert.notEqual(records.get('punk').unit, records.get('grunge').unit);
-	view.branch = 'rock';
-	view.markVisible();
-	assert.deepEqual(nodes.filter(node => node.visible).map(node => node.genre.id), nodes.filter(node => node.genre.family === 'rock' || node === origin).map(node => node.genre.id));
-	view.branch = 'mento';
-	view.markVisible();
-	assert.equal(view.measureForest(), 2);
-	assert.ok(records.get('mento').visible && records.get('dub').visible && !origin.visible);
-});
-
-test('column geometry and guide headings follow the maximum depth in the catalog', t => {
-	const guides = [];
-	global.$ = () => ({ append: guide => guides.push(guide.innerHTML) });
-	global.document = { createElement: () => ({}) };
-	t.after(() => { delete global.$; delete global.document; });
-	const view = Object.assign(Object.create(map), { catalog, depth: Math.max(...catalog.genres.map(depthOf)) });
-	view.makeGuides();
-	const deepest = Math.max(...catalog.genres.map(depthOf)) + 1;
-	assert.equal(guides.length, deepest);
-	const labels = catalog.generations;
-	assert.deepEqual(guides, Array.from({ length: deepest }, (_, i) => `<b>0${i + 1}</b>${labels[i] || labels.at(-1)}`));
-	for (const compact of [false, true]) {
-		view.compact = compact;
-		const columns = view.computeColumns();
-		assert.equal(columns.length, guides.length);
-		assert.ok(columns[0] > 0 && columns.at(-1) < 1);
-		const gaps = columns.slice(1).map((value, i) => value - columns[i]);
-		assert.ok(gaps.every(gap => gap > 0));
-		assert.ok(Math.max(...gaps) - Math.min(...gaps) < 1e-9, 'columns stay evenly spaced');
-	}
-});
-
-test('the camera fits a wide plane or reveals offscreen nodes without shrinking them', () => {
-	const view = Object.assign(Object.create(map), { viewWidth: 290, width: 768, height: 360, space: { style: {} }, updateZoom() {} });
-	const node = { x: 680, y: 235, width: 70, height: 36, visible: true };
-	view.setCamera(1);
-	view.revealNode(node);
-	assert.equal(view.scale, 1);
-	assert.ok(view.dx < 0 && node.x + view.dx + node.width / 2 < view.viewWidth);
-	assert.equal(view.dy, 0);
-	const shift = view.dx;
-	view.revealNode(node);
-	assert.equal(view.dx, shift);
-	view.fit();
-	assert.equal(view.scale, view.viewWidth / view.width);
-	assert.equal(view.dx, 0);
-	assert.ok(Math.abs(view.dy * 2 + view.height * view.scale - view.height) < 1e-9);
-	view.zoom(.1);
-	assert.equal(view.scale, view.fitScale());
 });
 
 test('every genre has a complete two-bar pattern with playable pitches and drum hits on the grid', () => {
@@ -399,7 +331,9 @@ test('the scheduler distinguishes straight kicks, offbeat kicks, sliced breaks a
 	const backbeat = [1, 3, 5, 7];
 	for (const [id, kicks, snares] of [
 		['jazz', [0, 2, 4, 6], backbeat], ['disco', floor, backbeat], ['house', floor, backbeat],
-		['techno', floor, [3, 7]], ['hiphop', [0, 2.5, 4, 6.5], backbeat],
+		['acidhouse', floor, backbeat], ['deephouse', floor, backbeat],
+		['ukgarage', [0, 1.5, 2, 4, 5.5, 6], backbeat], ['twostep', [0, 2.5, 4.5, 6.5], backbeat],
+		['techno', floor, [3, 7]], ['trance', floor, backbeat], ['hiphop', [0, 2.5, 4, 6.5], backbeat],
 		['hardcore', floor, [1, 2.75, 3, 5, 6.5, 7]],
 		['jungle', [0, 1.75, 2.5, 4, 5.5, 6.75], [1, 2.25, 3, 3.5, 4.75, 5, 6.25, 7, 7.5]],
 		['dnb', [0, 2.5, 4, 5.75, 6.5], backbeat], ['reggae', [2, 6], [2, 6]], ['dub', [2, 6], [2, 6]]

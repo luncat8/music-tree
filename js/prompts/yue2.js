@@ -176,6 +176,26 @@ const yue2Prompts = [
 	{
 		genre_id: 'chicagoblues', sample_id: 'main', lyrics: '',
 		style: 'English, Chicago blues, instrumental, no vocals, electric guitar, harmonica, drums, upright bass, amplified stop-time groove, 96 BPM'
+	},
+	{
+		genre_id: 'acidhouse', sample_id: 'main', lyrics: '',
+		style: 'English, Chicago acid house, instrumental, no vocals, squelchy 303-style synth-bass sequence, sliding resonant notes, steady four-on-the-floor kick, sparse claps, bright offbeat hi-hat, raw hypnotic warehouse loop, 124 BPM'
+	},
+	{
+		genre_id: 'deephouse', sample_id: 'main', lyrics: '',
+		style: 'English, Chicago deep house, instrumental, no vocals, soft four-on-the-floor kick, rounded syncopated electric bass, warm electric-piano seventh chords, filtered synth pad, patient late-night club loop, subtle gradual changes, 118 BPM'
+	},
+	{
+		genre_id: 'ukgarage', sample_id: 'main', lyrics: '',
+		style: 'English, late-1990s UK garage, instrumental, no vocals, shuffled hi-hats, clipped clap backbeat, buoyant syncopated kick, deep sub-bass, bright electric-piano and organ stabs, loose swing and tight low end, London club mix, 132 BPM'
+	},
+	{
+		genre_id: 'twostep', sample_id: 'main', lyrics: '',
+		style: 'English, 2-step garage, instrumental, no vocals, broken syncopated kick, crisp clap on beats two and four, shuffled hi-hats, deep sub-bass, sparse electric-piano motif, roomy UK club production, skippy half-time lilt, 132 BPM'
+	},
+	{
+		genre_id: 'trance', sample_id: 'main', lyrics: '',
+		style: 'English, early-1990s trance, instrumental, no vocals, four-on-the-floor kick, pulsing offbeat bass, repeating arpeggiated analog-synth sequence, wide sustained minor-key pads, gradual filter build and melodic release, spacious European club mix, 132 BPM'
 	}
 ];
 

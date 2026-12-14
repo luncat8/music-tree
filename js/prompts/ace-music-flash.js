@@ -176,6 +176,26 @@ const aceMusicFlashPrompts = [
 	{
 		genre_id: 'chicagoblues', sample_id: 'main', duration: 30, lyrics: '',
 		caption: 'Instrumental Chicago blues at 96 BPM. Amplified electric guitar and harmonica trade biting call-and-response phrases over upright bass, piano and drums with tight stop-time breaks, gritty electric club sound, ending on an answer hit.'
+	},
+	{
+		genre_id: 'acidhouse', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental Chicago acid house at 124 BPM. A steady four-on-the-floor kick anchors a repeating 303-style synth-bass line with sliding notes and resonant filter sweeps, while sparse claps and bright offbeat hats mark the groove. Keep it lean, hypnotic and raw, ending with a clean beat cut.'
+	},
+	{
+		genre_id: 'deephouse', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental Chicago deep house at 118 BPM. A soft four-on-the-floor kick holds a patient groove beneath rounded syncopated bass, warm electric-piano seventh chords and filtered pads that drift in and out. Keep the changes subtle and the mix spacious rather than building to a large drop; end on the groove.'
+	},
+	{
+		genre_id: 'ukgarage', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental late-1990s UK garage at 132 BPM. A buoyant syncopated kick and crisp clap sit beneath shuffled hi-hats; deep sub-bass answers bright electric-piano and organ stabs in short phrases. Keep the swing loose and the low end controlled, like a DJ-ready London club loop, ending with a tight stop.'
+	},
+	{
+		genre_id: 'twostep', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental late-1990s 2-step garage at 132 BPM. Syncopated kicks skip across a crisp clap backbeat, with shuffled hi-hats and deep sub-bass; a sparse electric-piano motif answers only in the gaps. Preserve the swung, broken pulse instead of a continuous four-on-the-floor kick, ending on a clipped downbeat.'
+	},
+	{
+		genre_id: 'trance', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental early-1990s European trance at 132 BPM. A firm four-on-the-floor kick and pulsing offbeat bass support a looping arpeggiated synth melody and wide sustained minor-key pads. Let the filter and layers rise gradually into a melodic release, then return to the motif; use a spacious, luminous club mix and end on a held chord.'
 	}
 ];
 
