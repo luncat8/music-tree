@@ -9,6 +9,7 @@ const audioExts = ['.opus', '.flac', '.mp3', '.wav', '.ogg', '.m4a', '.aac'];
 function modelOf(meta) {
 	const workflow = String(meta.workflow || '');
 	if (workflow.includes('stable')) return 'stable-audio';
+	if (workflow.includes('ace')) return 'ace-music-flash';
 	if (workflow.includes('yue2')) return 'yue2';
 	return meta.genre_id ? 'yue2' : 'stable-audio';
 }
@@ -47,7 +48,7 @@ function collect(root, destRoot = path.join(base, 'generated')) {
 					genre_id: genreId, file: genre.file, model, workflow: meta.workflow || '',
 					checkpoint: meta.checkpoint, sample_id: sampleId, take, seed: meta.seed,
 					src: path.relative(path.dirname(destRoot), dest).split(path.sep).join('/'),
-					text: meta.style || meta.text || '', lyrics: meta.lyrics || '', seconds: meta.seconds || null
+					text: meta.style || meta.caption || meta.text || '', lyrics: meta.lyrics || '', seconds: meta.seconds || meta.duration || null
 				});
 			}
 		}

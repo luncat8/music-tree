@@ -13,6 +13,12 @@ const atlasGenerated = {
 			if (this.genre) this.page.innerHTML = this.render(this.genre);
 		});
 	},
+	models() {
+		return this.prompts ? Object.keys(this.prompts.models) : ['stable-audio', 'yue2'];
+	},
+	label(model) {
+		return this.prompts && this.prompts.models[model] ? this.prompts.models[model].label : model;
+	},
 	takes(genreId, model) {
 		const index = typeof generatedIndex !== 'undefined' ? generatedIndex : { takes: [] };
 		return (index.takes || []).filter(take => take.genre_id === genreId && take.model === model)
@@ -22,7 +28,10 @@ const atlasGenerated = {
 		if (!this.prompts) return '';
 		const prompt = this.prompts.get(genreId, model);
 		if (!prompt) return '';
-		return model === 'stable-audio' ? prompt.text : prompt.style;
+		if (model === 'stable-audio') return prompt.text;
+		if (model === 'yue2') return prompt.style;
+		if (model === 'ace-music-flash') return prompt.caption;
+		return prompt.text || prompt.style || prompt.caption || '';
 	},
 	takeCard(take) {
 		const meta = [`take ${take.take}`, `seed ${take.seed}`, take.checkpoint].filter(Boolean).join(' · ');
@@ -31,22 +40,21 @@ const atlasGenerated = {
 	render(genre) {
 		this.genre = genre;
 		const model = this.model;
-		const label = model === 'stable-audio' ? 'Stable Audio 3' : 'YuE2';
-		const other = model === 'stable-audio' ? 'yue2' : 'stable-audio';
-		const otherLabel = other === 'stable-audio' ? 'Stable Audio 3' : 'YuE2';
+		const label = this.label(model);
+		const models = this.models();
 		const takes = this.takes(genre.id, model);
-		const otherTake = this.takes(genre.id, other).find(take => take.take === 1);
 		const prompt = this.promptText(genre.id, model) || 'No prompt written for this model yet.';
-		const buttons = ['stable-audio', 'yue2'].map(name => {
+		const buttons = models.map(name => {
 			const active = name === model;
-			const text = name === 'stable-audio' ? 'Stable Audio 3' : 'YuE2';
-			return `<button type="button" class="model-button${active ? ' is-active' : ''}" data-model="${name}" aria-pressed="${active}">${text}</button>`;
+			return `<button type="button" class="model-button${active ? ' is-active' : ''}" data-model="${name}" aria-pressed="${active}">${this.label(name)}</button>`;
 		}).join('');
 		const takeList = takes.length
 			? takes.map(take => this.takeCard(take)).join('')
 			: `<p class="empty-takes">No ${label} takes for this genre yet. Run the batch generator, rebuild the index, then reload.</p>`;
-		const compare = otherTake
-			? `<section class="file-section"><h4 class="section-kicker">Take 1 across models</h4><p>Same sample and take number. Flip the model above to hear more takes.</p>${this.takeCard(otherTake)}</section>`
+		const compareTakes = models.filter(name => name !== model)
+			.map(name => this.takes(genre.id, name).find(take => take.take === 1)).filter(Boolean);
+		const compare = compareTakes.length
+			? `<section class="file-section"><h4 class="section-kicker">Take 1 across models</h4><p>Same sample and take number. Flip the model above to hear more takes.</p>${compareTakes.map(take => this.takeCard(take)).join('')}</section>`
 			: '';
 		return `<section class="file-section"><h4 class="section-kicker">Model</h4><div class="model-row">${buttons}</div></section>`
 			+ `<section class="file-section"><h4 class="section-kicker">${label} prompt</h4><p class="prompt-text">${prompt}</p></section>`

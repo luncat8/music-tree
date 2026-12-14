@@ -10,7 +10,7 @@ const base = path.join(__dirname, '..');
 function entries() {
 	return catalog.genres.map(genre => {
 		const entry = generationPrompts.entry(genre.id);
-		if (!entry || !entry.stable || !entry.yue2) throw new Error(`missing prompt for ${genre.id}`);
+		if (!entry || !entry.stable || !entry.yue2 || !entry.ace) throw new Error(`missing prompt for ${genre.id}`);
 		return { genre, entry };
 	});
 }
@@ -31,11 +31,19 @@ function stablePack(rows) {
 	};
 }
 
+function acePack(rows) {
+	return rows.map(({ genre, entry }) => ({
+		genre_id: genre.id, sample_id: entry.sample_id, caption: entry.ace.caption,
+		lyrics: entry.ace.lyrics, duration: entry.ace.duration
+	}));
+}
+
 function unifiedPack(rows) {
-	return { samples: rows.map(({ genre, entry }) => ({
+	return { list: rows.map(({ genre, entry }) => ({
 		genre_id: genre.id, sample_id: entry.sample_id, bpm: patternScores[genre.id].bpm,
-		seconds: entry.stable.seconds, steps: entry.stable.steps,
-		stable: { text: entry.stable.text }, yue2: { style: entry.yue2.style, lyrics: entry.yue2.lyrics }
+		stable: { text: entry.stable.text, seconds: entry.stable.seconds, steps: entry.stable.steps },
+		yue2: { style: entry.yue2.style, lyrics: entry.yue2.lyrics },
+		ace: { caption: entry.ace.caption, lyrics: entry.ace.lyrics, duration: entry.ace.duration }
 	})) };
 }
 
@@ -48,11 +56,14 @@ function main(argv) {
 	const wanted = genreIndex >= 0 ? argv[genreIndex + 1].split(',') : null;
 	const rows = entries().filter(({ genre }) => !wanted || wanted.includes(genre.id));
 	if (!rows.length) throw new Error('no genres selected');
-	const pack = model === 'yue2' ? yue2Pack(rows) : model === 'stable-audio' ? stablePack(rows) : unifiedPack(rows);
+	const pack = model === 'yue2' ? yue2Pack(rows)
+		: model === 'stable-audio' ? stablePack(rows)
+		: model === 'ace-music-flash' ? acePack(rows)
+		: unifiedPack(rows);
 	const text = JSON.stringify(pack, null, '\t') + '\n';
 	if (out) fs.writeFileSync(path.resolve(out), text);
 	else process.stdout.write(text);
 }
 
 if (require.main === module) main(process.argv.slice(2));
-module.exports = { entries, yue2Pack, stablePack, unifiedPack };
+module.exports = { entries, yue2Pack, stablePack, acePack, unifiedPack };
