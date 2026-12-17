@@ -34,6 +34,45 @@ const jazzLineage = [
 		core: ['Keyboards', 'Electric guitar', 'Electric bass'], optional: ['Drums', 'Saxophone', 'Trumpet', 'Synthesizer'], techniques: ['Extended solo forms', 'Odd meters', 'Electric comping'], traits: ['Improvised', 'Electric'],
 		landmark: { title: 'Bitches Brew', wiki: 'Bitches_Brew', artist: 'Miles Davis', artistWiki: 'Miles_Davis', year: '1970', note: 'Notice how the pulse stays vague while the electric keyboards circle the same few chords.' },
 		study: { title: 'Chameleon', wiki: 'Chameleon_(composition)', artist: 'Herbie Hancock', artistWiki: 'Herbie_Hancock', year: '1973', note: 'Learn the bass riff and the four-bar synth melody before trying a solo over them.' }
+	},
+	{
+		file: 50, id: 'cooljazz', name: 'Cool jazz', wiki: 'Cool_jazz', parent: 'bebop', family: 'jazz', date: 'Late 1940s', place: 'New York & California, US',
+		influences: [['swing', 'Kept swing’s relaxed phrasing and arranged ensemble blend rather than bebop’s breakneck attack.']],
+		shift: 'Cool jazz pulled back from bebop’s speed and heat toward lighter tone, softer dynamics and carefully arranged counterpoint. Horns blend with minimal vibrato while the rhythm section leaves open air around the line.',
+		core: ['Trumpet', 'Alto saxophone', 'Upright bass', 'Drums'], optional: ['Piano', 'Trombone', 'Vibraphone'],
+		techniques: ['Light vibrato', 'Contrapuntal arranging', 'Brushed swing'], traits: ['Restrained', 'Arranged'],
+		landmark: { title: 'Boplicity', artist: 'Miles Davis', artistWiki: 'Miles_Davis', year: '1949', note: 'Hear how the nonet voices the horns like a single soft instrument rather than a row of competing soloists.' },
+		study: { title: 'Take Five', wiki: 'Take_Five', artist: 'Dave Brubeck', ensemble: 'Quartet', artistWiki: 'Dave_Brubeck', year: '1959', note: 'Count three plus two through each bar while keeping the ride pulse light and unhurried.' }
+	},
+	{
+		file: 51, id: 'hardbop', name: 'Hard bop', wiki: 'Hard_bop', parent: 'bebop', family: 'jazz', date: 'Mid-1950s', place: 'East Coast United States',
+		influences: [
+			['blues', 'Kept earthy blue notes and twelve-bar forms at the heart of the written themes.'],
+			['rhythm', 'Brought a heavier, dance-ready backbeat and gospel-rooted chord hits into the small combo.']
+		],
+		shift: 'Hard bop answered bebop’s complexity and cool jazz’s reserve with grit and swing. Tenor saxophone, trumpet and piano drive blues- and gospel-colored melodies over a fuller bass and assertive, punchy drums.',
+		core: ['Trumpet', 'Tenor saxophone', 'Piano', 'Upright bass', 'Drums'], optional: ['Trombone', 'Electric guitar'],
+		techniques: ['Blues-inflected heads', 'Driving ride swing', 'Gospel call and response'], traits: ['Small combo', 'Soul-influenced'],
+		landmark: { title: 'Moanin’', wiki: 'Moanin%27_(song)', artist: 'Art Blakey', ensemble: 'and the Jazz Messengers', artistWiki: 'Art_Blakey', year: '1959', note: 'Follow the piano’s short opening phrase and the horns answering it before the full swing locks in.' },
+		study: { title: 'Blue Train', artist: 'John Coltrane', artistWiki: 'John_Coltrane', year: '1958', note: 'Learn the minor-blues riff head in unison first, then keep the swung phrasing punchy without rushing.' }
+	},
+	{
+		file: 52, id: 'modaljazz', name: 'Modal jazz', wiki: 'Modal_jazz', parent: 'bebop', family: 'jazz', date: 'Late 1950s', place: 'New York City, US',
+		influences: [['cooljazz', 'Shared its spacious, understated pacing and calm tone so a single harmony could breathe.']],
+		shift: 'Instead of racing through a new chord every two beats as in bebop, modal jazz stays on one scale or mode for long stretches. Soloists build lines horizontally from melody and rhythm rather than outlining dense changes.',
+		core: ['Trumpet', 'Tenor saxophone', 'Piano', 'Upright bass', 'Drums'], optional: ['Alto saxophone', 'Electric guitar'],
+		techniques: ['Modal improvisation', 'Quartal voicings', 'Static pedal harmony'], traits: ['Spacious', 'Improvised'],
+		landmark: { title: 'So What', wiki: 'So_What_(Miles_Davis_composition)', artist: 'Miles Davis', artistWiki: 'Miles_Davis', year: '1959', note: 'Notice how sixteen bars stay in D Dorian before the same two-chord piano answer shifts up a single half step.' },
+		study: { title: 'Impressions', artist: 'John Coltrane', artistWiki: 'John_Coltrane', year: '1963', note: 'Stay inside one Dorian scale and create contrast through rhythm, register and rests instead of changing chords.' }
+	},
+	{
+		file: 53, id: 'souljazz', name: 'Soul jazz', wiki: 'Soul_jazz', parent: 'hardbop', family: 'jazz', date: 'Late 1950s–60s', place: 'United States',
+		influences: [['soul', 'Drew directly on soul’s church-rooted organ swells, repeating grooves and earthy vocal phrasing.']],
+		shift: 'Soul jazz centered the combo around the Hammond organ, letting its left hand or foot pedals take over the walking bass. Bluesy, riff-based themes and a warm gospel backbeat make the groove immediately danceable.',
+		core: ['Organ', 'Tenor saxophone', 'Drums'], optional: ['Electric guitar', 'Leslie speaker', 'Trumpet', 'Electric bass'],
+		techniques: ['Organ bass pedals', 'Bluesy riff heads', 'Shuffle groove'], traits: ['Groove-led', 'Gospel-influenced'],
+		landmark: { title: 'Back at the Chicken Shack', wiki: 'Back_at_the_Chicken_Shack', artist: 'Jimmy Smith', year: '1963', note: 'Hear how the organ carries both the bass line and sustained chords while leaving room for the saxophone and guitar.' },
+		study: { title: 'Mercy, Mercy, Mercy', wiki: 'Mercy,_Mercy,_Mercy', artist: 'Cannonball Adderley', artistWiki: 'Cannonball_Adderley', year: '1966', note: 'Keep the four-bar gospel chord figure warm and even before adding short bluesy fills between phrases.' }
 	}
 ];
 
