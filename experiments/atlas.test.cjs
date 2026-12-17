@@ -134,7 +134,7 @@ test('the atlas keeps its offshoots and traces the UK rave route as primary line
 test('the Kingston files trace the mento route to dub and connect it to jungle', () => {
 	const ids = ['ska', 'rocksteady', 'reggae', 'dub'];
 	const route = ids.map(id => catalog.get(id));
-	assert.equal(catalog.genres.length, 49);
+	assert.equal(catalog.genres.length, 61);
 	assert.deepEqual(route.map(genre => genre.parent), ['mento', 'ska', 'rocksteady', 'reggae']);
 	assert.ok(route.every(genre => genre.family === 'mento'));
 	assert.deepEqual(route.map(genre => catalog.number(genre)), ['021', '022', '023', '024']);
@@ -275,7 +275,7 @@ test('Led to lists direct children before influence-only paths', t => {
 
 test('search composes terms across name, family, instrument, artist, piece, place and era', () => {
 	assert.deepEqual(catalog.search('  Trumpet   ORLEANS ').map(genre => genre.id), ['jazz']);
-	assert.deepEqual(catalog.search('punk 1970s').map(genre => genre.id), ['punk']);
+	assert.deepEqual(catalog.search('punk 1970s').map(genre => genre.id), ['punk', 'postpunk']);
 	assert.deepEqual(catalog.search('planet rock').map(genre => genre.id), ['hiphop']);
 	assert.ok(catalog.search('fusion').some(genre => genre.id === 'fusion'));
 	assert.ok(catalog.search('chic').some(genre => genre.id === 'disco'));
