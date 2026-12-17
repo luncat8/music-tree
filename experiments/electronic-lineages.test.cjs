@@ -10,7 +10,7 @@ const ids = ['acidhouse', 'deephouse', 'ukgarage', 'twostep', 'trance'];
 
 test('electronic dance styles extend house and techno without changing existing file numbers', () => {
 	const genres = ids.map(id => catalog.get(id));
-	assert.equal(catalog.genres.length, 49);
+	assert.equal(catalog.genres.length, 61);
 	assert.deepEqual(genres.map(genre => catalog.number(genre)), ['045', '046', '047', '048', '049']);
 	assert.deepEqual(genres.map(genre => genre.parent), ['house', 'house', 'house', 'ukgarage', 'techno']);
 	assert.ok(genres.every(genre => genre.family === 'rhythm'));
