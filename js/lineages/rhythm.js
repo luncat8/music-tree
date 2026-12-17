@@ -181,6 +181,39 @@ const rhythmLineage = [
 		techniques: ['Arpeggiated ostinato', 'Filter build', 'Offbeat bass'], traits: ['Electronic', 'Melodic', 'Build and release'],
 		landmark: { title: 'Café del Mar', artist: 'Energy 52', artistWiki: 'Energy_52', year: '1993', note: 'Listen for the repeating minor-key motif as the surrounding layers slowly widen.' },
 		study: { title: 'For an Angel', artist: 'Paul van Dyk', artistWiki: 'Paul_van_Dyk', year: '1994', note: 'Learn the arpeggiated hook first, then add the sustained chords without losing the steady kick pulse.' }
+	},
+	{
+		file: 58, id: 'dubstep', name: 'Dubstep', aliases: ['dub step'], wiki: 'Dubstep', parent: 'twostep', family: 'rhythm', date: 'Early 2000s', place: 'South London, UK',
+		influences: [
+			['dub', 'Shaped its cavernous space, echoing snare trails and sub-bass built for sound-system weight.'],
+			['jungle', 'Passed down dark sound-system pressure, rolling bass movement and UK pirate-radio lineage.']
+		],
+		shift: 'Dubstep stripped 2-step garage down to its darkest essentials and pulled the snare onto beat three for a brooding half-time feel around 140 BPM. Deep, undulating sub-bass fills the wide gaps left by sparse percussion.',
+		core: ['Synthesizer', 'Sampler', 'Drum machine'], optional: ['Sequencer', 'Turntables', 'Mixing desk'],
+		techniques: ['Half-time snare', 'Sub-bass modulation', 'Dub echo space'], traits: ['Sound-system culture', 'Bass-heavy', 'Electronic'],
+		landmark: { title: 'Midnight Request Line', wiki: 'Midnight_Request_Line', artist: 'Skream', artistWiki: 'Skream', year: '2005', note: 'Notice the single stark snare on beat three and how much silence stays around the sub-bass and eerie synth motif.' },
+		study: { title: 'Night', artist: 'Benga and Coki', year: '2008', note: 'Nod at half the 140 BPM count, placing the snare on beat three while a short repeating bass figure anchors the bar.' }
+	},
+	{
+		file: 59, id: 'boombap', name: 'Boom bap', aliases: ['boom-bap'], wiki: 'Boom_bap', parent: 'hiphop', family: 'rhythm', date: 'Late 1980s–1990s', place: 'East Coast United States',
+		influences: [['jazz', 'Supplied warm piano chords, upright bass lines and horn snippets sliced into gritty loops.']],
+		shift: 'Boom bap centered East Coast hip-hop on the punchy, raw contrast between an acoustic-style kick (“boom”) and a snapping snare (“bap”). Producers chopped short loops from dusty jazz and soul records on hardware samplers.',
+		core: ['Sampler', 'Drum machine', 'Voice'], optional: ['Turntables', 'Electric bass', 'Piano'],
+		techniques: ['Sample chopping', 'Hard kick-snare mix', 'Swung quantization'], traits: ['Groove-led', 'Sampled'],
+		landmark: { title: 'N.Y. State of Mind', artist: 'Nas', artistWiki: 'Nas', year: '1994', note: 'Hear how a stark, repeating piano stab and crisp, unadorned drums leave complete focus on the vocal delivery.' },
+		study: { title: 'They Reminisce Over You (T.R.O.Y.)', wiki: 'They_Reminisce_Over_You_(T.R.O.Y.)', artist: 'Pete Rock & C.L. Smooth', year: '1992', note: 'Count the kick placements between the steady snares on two and four while following the looped horn phrase.' }
+	},
+	{
+		file: 60, id: 'neosoul', name: 'Neo-soul', aliases: ['neo soul'], wiki: 'Neo_soul', parent: 'soul', family: 'rhythm', date: '1990s', place: 'United States',
+		influences: [
+			['hiphop', 'Brought unquantized swung drum grooves, deep low end and loop-minded restraint to live bands.'],
+			['jazz', 'Enriched classic soul harmony with warm ninth, eleventh and minor-seventh keyboard voicings.']
+		],
+		shift: 'Neo-soul paired 1970s-style organic soul singing with jazz harmony and the loose, behind-the-beat pocket of hip-hop. Warm electric piano, round bass and live-feeling drums favor intimacy and groove over slick pop polish.',
+		core: ['Voice', 'Electric piano', 'Electric bass', 'Drums'], optional: ['Backing vocals', 'Electric guitar', 'Organ', 'Sampler'],
+		techniques: ['Behind-the-beat pocket', 'Extended ninth chords', 'Layered vocal harmony'], traits: ['Soul-influenced', 'Groove-led'],
+		landmark: { title: 'Brown Sugar', wiki: 'Brown_Sugar_(D%27Angelo_song)', artist: 'D’Angelo', artistWiki: 'D%27Angelo', year: '1995', note: 'Listen for how slightly behind the grid the drums and keyboards sit against the hypnotic repeating vamp.' },
+		study: { title: 'On & On', wiki: 'On_%26_On_(Erykah_Badu_song)', artist: 'Erykah Badu', artistWiki: 'Erykah_Badu', year: '1997', note: 'Hold back slightly on the backbeat and keep the warm minor-seventh chord pattern relaxed across the loop.' }
 	}
 ];
 
