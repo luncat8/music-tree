@@ -54,8 +54,9 @@ getObj().data().action()
 	js/marks.js — shared inline icon references and family swatches.
 	js/map.js — node layout, branch and influence links, filter and camera.
 	js/profile.js — genre file, lineage links, reference links, rhythm grid and transport display.
-	js/audio.js — two-bar studies, Web Audio scheduling and cancellation.
-	js/prompts/*.js — generation prompts, one file per audio model, all 49 genres.
+	js/scores.js — original two-bar pattern scores and drum helpers.
+	js/audio.js — Web Audio scheduling, synthesis and cancellation.
+	js/prompts/*.js — generation prompts, one file per audio model, all 61 genres.
 	js/prompts.js, js/generated.js — prompt composer and Generated tab.
 	generated/index.js — collected takes index, written by tools/build-generated-index.cjs.
 	js/library.js — page navigation, index, keyboard search and field guide.
@@ -132,10 +133,10 @@ getObj().data().action()
 
 ## current workstream
 
-- The atlas follows 49 genres from six starting points: Blues, Jazz, Mento, Country, Son cubano and Danzón. House and Techno branch into Acid House, Deep House, UK Garage, 2-step Garage and Trance. Each filter keeps its family and primary ancestors; tabs persist across genres, and sound diagrams show each study’s kicks and snares. Genre plates are deferred and instrument imagery is low priority (`plan-deferred.md`). Preserve keyboard access, local assets and gesture-initiated audio.
+- The atlas follows 61 genres from six starting points: Blues, Jazz, Mento, Country, Son cubano and Danzón. Jazz covers Swing, Bebop, Cool jazz, Hard bop, Modal jazz, Soul jazz and Fusion; Rock extends into Post-punk, Shoegaze, Thrash metal and Doom metal; R&B/electronic spans Acid/Deep house, UK garage, 2-step, Dubstep, Trance, Boom bap and Neo-soul; Blues includes Boogie-woogie and Chicago blues. Each filter keeps its family and primary ancestors; tabs persist across genres, and sound diagrams show each study’s kicks and snares. Genre plates are deferred and instrument imagery is low priority (`plan-deferred.md`). Preserve keyboard access, local assets and gesture-initiated audio.
 - `node --test experiments/*.test.cjs` checks offline assets, graph and lineage integrity, archive numbering, references, studies, rhythm grids, prompt coverage and integration.
 - Records live in `js/lineages/*.js`, one per family, each carrying its `file` slot. Append a branch there; `js/catalog.js` only composes and never holds records.
-- Prompts live per model in `js/prompts/`: Stable Audio tagged prose with `Length: N seconds` matching `seconds`, YuE2 language-first comma style with `instrumental, no vocals` and empty lyrics, ACE Music Flash instrumental captions with empty lyrics and `duration` seconds. All cover 49 ids at study BPM; `js/prompts.js` composes, `tools/export-generation-prompts.cjs` exports packs, and null rows stay tolerated.
+- Prompts live per model in `js/prompts/`: Stable Audio tagged prose with `Length: N seconds` matching `seconds`, YuE2 language-first comma style with `instrumental, no vocals` and empty lyrics, ACE Music Flash instrumental captions with empty lyrics and `duration` seconds. All cover 61 ids at study BPM; `js/prompts.js` composes, `tools/export-generation-prompts.cjs` exports packs, and null rows stay tolerated.
 - Takes arrive in `generated/<NNN>-<id>/<model>/<sample>/take-N.ext` (audio git-ignored, index from `tools/build-generated-index.cjs --src <dir>`); the Generated tab keeps the model fixed across genres and pairs take 1 across models.
 - Map columns and headings derive from catalog depth. Cards fit the column gaps and row spacing; a long label shrinks to its card rather than wrapping, so card height stays fixed. Keep camera viewport bounds separate from the minimum-width plane so new columns stay readable.
 
