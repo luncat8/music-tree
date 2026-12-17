@@ -14,6 +14,7 @@ const genreCatalog = {
 	},
 		instruments: {
 		'Acoustic guitar': 'Acoustic_guitar',
+		'Alto saxophone': 'Alto_saxophone',
 		'Backing vocals': 'Backing_vocalist',
 		'Bass guitar': 'Bass_guitar',
 		Brass: 'Brass_instrument',
@@ -25,6 +26,7 @@ const genreCatalog = {
 		'Effects pedals': 'Effects_unit',
 		'Electric bass': 'Bass_guitar',
 		'Electric guitar': 'Electric_guitar',
+		'Electric piano': 'Electric_piano',
 		Guitar: 'Guitar',
 		Banjo: 'Banjo',
 		Fiddle: 'Fiddle',
