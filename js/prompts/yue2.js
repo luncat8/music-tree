@@ -196,6 +196,54 @@ const yue2Prompts = [
 	{
 		genre_id: 'trance', sample_id: 'main', lyrics: '',
 		style: 'English, early-1990s trance, instrumental, no vocals, four-on-the-floor kick, pulsing offbeat bass, repeating arpeggiated analog-synth sequence, wide sustained minor-key pads, gradual filter build and melodic release, spacious European club mix, 132 BPM'
+	},
+	{
+		genre_id: 'cooljazz', sample_id: 'main', lyrics: '',
+		style: 'English, late-1940s cool jazz, instrumental, no vocals, muted trumpet, airy alto saxophone, minimal vibrato, walking upright bass, brushed drums, sparse soft piano voicings, relaxed contrapuntal arrangement, warm dry studio room, 108 BPM'
+	},
+	{
+		genre_id: 'hardbop', sample_id: 'main', lyrics: '',
+		style: 'English, mid-1950s hard bop jazz, instrumental, no vocals, punchy trumpet, warm tenor saxophone, gospel piano comping, deep walking upright bass, driving ride-cymbal swing, snappy snare accents, earthy blues-inflected quintet, lively studio mix, 156 BPM'
+	},
+	{
+		genre_id: 'modaljazz', sample_id: 'main', lyrics: '',
+		style: 'English, late-1950s modal jazz, instrumental, no vocals, muted trumpet, tenor saxophone, stacked-fourth piano chords, walking upright bass, crisp ride cymbal, single D Dorian mode, spacious horizontal improvisation, calm resonant acoustic room, 132 BPM'
+	},
+	{
+		genre_id: 'souljazz', sample_id: 'main', lyrics: '',
+		style: 'English, late-1950s soul jazz, instrumental, no vocals, warm Hammond organ with rotary speaker, organ bass line, bluesy tenor saxophone, clean hollow-body electric guitar, shuffling backbeat drums, gospel seventh chords, intimate club groove, 116 BPM'
+	},
+	{
+		genre_id: 'postpunk', sample_id: 'main', lyrics: '',
+		style: 'English, late-1970s British post-punk, instrumental, no vocals, driving melodic chorus bass guitar, sharp angular electric guitar stabs, crisp echoing drums, subtle cold synthesizer pad, stark negative space, dry tense dub-tinged mix, 134 BPM'
+	},
+	{
+		genre_id: 'shoegaze', sample_id: 'main', lyrics: '',
+		style: 'English, early-1990s shoegaze, instrumental, no vocals, layered electric guitars, thick fuzz, shimmering chorus, cavernous reverse reverb, gliding sustained major-seventh chords, steady driving drums, warm bass, dreamy enveloping wall of sound, 110 BPM'
+	},
+	{
+		genre_id: 'thrash', sample_id: 'main', lyrics: '',
+		style: 'English, early-1980s thrash metal, instrumental, no vocals, aggressive double-tracked distorted electric guitars, fast palm-muted chromatic riffs, clanking bass guitar, relentless double-kick drums, sharp snare, cutting dry precision mix, 196 BPM'
+	},
+	{
+		genre_id: 'doom', sample_id: 'main', lyrics: '',
+		style: 'English, mid-1980s doom metal, instrumental, no vocals, heavily downtuned distorted electric guitar, thick saturated fuzz bass, sparse crushing half-time drums, booming kick, cavernous snare on beat three, long sustained dark power chords, brooding weight, 68 BPM'
+	},
+	{
+		genre_id: 'dubstep', sample_id: 'main', lyrics: '',
+		style: 'English, early-2000s South London dubstep, instrumental, no vocals, deep undulating sub-bass, sparse half-time drums, lone echoing snare on beat three, crisp kick, eerie minor-key synth plucks, dub tape delay, dark spacious sound-system mix, 140 BPM'
+	},
+	{
+		genre_id: 'boombap', sample_id: 'main', lyrics: '',
+		style: 'English, 1990s East Coast boom bap hip-hop, instrumental, no vocals, punchy acoustic-style kick, cracking dry snare, chopped dusty jazz piano chords, muted horn stabs, deep round bass, subtle vinyl crackle, raw gritty sampler groove, 92 BPM'
+	},
+	{
+		genre_id: 'neosoul', sample_id: 'main', lyrics: '',
+		style: 'English, 1990s neo-soul, instrumental, no vocals, warm electric piano with tremolo, extended ninth and minor-seventh chords, round melodic electric bass, dry unquantized swung live drums, loose behind-the-beat pocket, intimate analog studio mix, 84 BPM'
+	},
+	{
+		genre_id: 'boogiewoogie', sample_id: 'main', lyrics: '',
+		style: 'English, 1920s boogie-woogie blues, instrumental, no vocals, solo weathered upright piano, relentless swung eight-to-the-bar left-hand bass ostinato, syncopated right-hand chord stabs, blue-note riffs and tremolos, lively wooden room acoustics, 136 BPM'
 	}
 ];
 
