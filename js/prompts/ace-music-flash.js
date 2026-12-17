@@ -196,6 +196,54 @@ const aceMusicFlashPrompts = [
 	{
 		genre_id: 'trance', sample_id: 'main', duration: 30, lyrics: '',
 		caption: 'Instrumental early-1990s European trance at 132 BPM. A firm four-on-the-floor kick and pulsing offbeat bass support a looping arpeggiated synth melody and wide sustained minor-key pads. Let the filter and layers rise gradually into a melodic release, then return to the motif; use a spacious, luminous club mix and end on a held chord.'
+	},
+	{
+		genre_id: 'cooljazz', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental late-1940s cool jazz at 108 BPM. Muted trumpet and airy alto saxophone weave restrained, contrapuntal lines with minimal vibrato over a walking upright bass, brushed swing drums and sparse piano voicings. Keep the dynamics hushed and unhurried in a warm dry studio room, ending softly on a held major-ninth chord.'
+	},
+	{
+		genre_id: 'hardbop', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental mid-1950s hard bop jazz at 156 BPM. Punchy trumpet and warm tenor saxophone trade earthy blues-inflected phrases above deep walking upright bass, driving ride-cymbal swing and gospel-tinged piano comping with crisp snare accents. Lively, close-mic\'d East Coast studio energy, ending sharply on a unison turnaround hit.'
+	},
+	{
+		genre_id: 'modaljazz', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental late-1950s modal jazz at 132 BPM anchored on a single D Dorian mode. Walking upright bass and crisp ride cymbal leave wide room for sparse stacked-fourth piano chords while muted trumpet and tenor saxophone explore calm, unhurried horizontal melodies without rapid chord changes. Spacious resonant acoustic mix, ending on a lingering quartal chord.'
+	},
+	{
+		genre_id: 'souljazz', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental late-1950s soul jazz at 116 BPM. A warm tonewheel organ through a rotary speaker drives both the walking bass and sustained gospel seventh chords while tenor saxophone plays a bluesy riff melody and clean hollow-body guitar comps over a shuffling drum backbeat. Rich, buoyant club-room groove, ending on a ringing organ chord.'
+	},
+	{
+		genre_id: 'postpunk', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental late-1970s British post-punk at 134 BPM. A prominent, chorus-tinged bass guitar carries a relentless melodic eighth-note hook while bright, angular electric guitar stabs slice through stark empty space over crisp echoing drums and a faint cold synth pad. Dry, tense mix with dub-influenced room depth, ending abruptly on a clipped snare.'
+	},
+	{
+		genre_id: 'shoegaze', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental early-1990s shoegaze at 110 BPM. Layered electric guitars soaked in thick fuzz, shimmering chorus and cavernous reverse reverb merge into a gliding wall of sustained major-seventh chords above warm bass and steady driving drums. Dreamy, enveloping stereo wash with soft edges, ending fading into a luminous reverb tail.'
+	},
+	{
+		genre_id: 'thrash', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental early-1980s thrash metal at 196 BPM. Razor-tight double-tracked distorted guitars tear through a fast palm-muted chromatic riff locked to clanking bass guitar, relentless double-kick drums and snapping snare hits. Cutting, dry, aggressive production with zero muddy reverb, ending on a sudden unison power-chord stop.'
+	},
+	{
+		genre_id: 'doom', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental mid-1980s doom metal at 68 BPM. Heavily downtuned electric guitar and thick bass saturate the room with slow, crushing fuzz power chords while sparse half-time drums drop a booming kick on beat one and a cavernous snare on beat three. Dark, brooding weight with long natural decay, ending on a slowly fading low chord.'
+	},
+	{
+		genre_id: 'dubstep', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental early-2000s South London dubstep at 140 BPM in a sparse half-time pulse. A crisp kick hits beat one and a lone echoing snare lands on beat three, opening dark space for deep, undulating sub-bass and eerie minor-key synth plucks trailing into dub tape delay. Heavy sound-system low end without harsh distortion, ending on an echo tail.'
+	},
+	{
+		genre_id: 'boombap', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental 1990s East Coast boom bap hip-hop at 92 BPM. A punchy acoustic-style kick and a cracking dry snare carry a head-nodding groove around chopped dusty jazz piano chords, subtle muted horn stabs and deep round bass with light vinyl crackle. Gritty, raw hardware-sampler texture with crisp swing, ending clean on the snare.'
+	},
+	{
+		genre_id: 'neosoul', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental 1990s neo-soul at 84 BPM. Warm electric piano with gentle tremolo voices lush extended ninth and minor-seventh chords over a round melodic electric bass, clean subtle guitar swells and dry live drums playing a loose behind-the-beat pocket. Intimate, analog and unhurried studio groove, ending softly on a sustained ninth chord.'
+	},
+	{
+		genre_id: 'boogiewoogie', sample_id: 'main', duration: 30, lyrics: '',
+		caption: 'Instrumental 1920s boogie-woogie blues at 136 BPM on a solo weathered upright piano. The left hand drives a relentless swung eight-to-the-bar bass ostinato across a twelve-bar blues while the right hand sparkles with syncopated chord stabs, blue-note riffs and brisk tremolos. Lively wooden room sound, ending on a classic cascading turnaround.'
 	}
 ];
 
