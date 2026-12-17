@@ -196,6 +196,54 @@ const stableAudioPrompts = [
 	{
 		genre_id: 'trance', sample_id: 'main', seconds: 30, steps: 8,
 		text: 'TrackType: Music, VocalType: Instrumental, Genre: Trance, Genre: Techno, Instruments: Drum machine, Synthesizer, Sequencer, Electric bass. An early-1990s European trance progression at 132 BPM. A firm four-on-the-floor kick and pulsing offbeat bass anchor a repeating arpeggiated synth figure beneath a wide minor-key pad. Over a 16-bar rise, open the filter and add layers gradually, then return to the hook without a sudden festival-style drop. End on a held chord. Length: 30 seconds'
+	},
+	{
+		genre_id: 'cooljazz', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Cool jazz, Genre: Jazz, Instruments: Trumpet, Alto saxophone, Upright bass, Brushed drums, Piano. A relaxed late-1940s cool jazz ensemble at 108 BPM in a warm dry studio room. Muted trumpet and airy alto saxophone play restrained contrapuntal lines with minimal vibrato over walking upright bass, brushed swing snare and soft sparse piano voicings. Keep dynamics understated and leave open space around every phrase; end gently on a held major-ninth chord. Length: 30 seconds'
+	},
+	{
+		genre_id: 'hardbop', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Hard bop, Genre: Jazz, Instruments: Trumpet, Tenor saxophone, Piano, Upright bass, Drums. A driving mid-1950s East Coast hard bop quintet at 156 BPM. Warm tenor saxophone and punchy trumpet trade blues-inflected phrases over a deep walking upright bass, assertive ride-cymbal swing and gospel-rooted piano comping with crisp snare accents. Capture close, lively 1950s studio punch with balanced horn interplay; end cleanly on a tight unison turnaround hit. Length: 30 seconds'
+	},
+	{
+		genre_id: 'modaljazz', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Modal jazz, Genre: Jazz, Instruments: Trumpet, Tenor saxophone, Piano, Upright bass, Drums. A spacious late-1950s modal jazz quintet at 132 BPM resting on a single D Dorian mode. A steady walking upright bass and crisp ride cymbal support sparse stacked-fourth piano chords while muted trumpet and tenor saxophone shape calm, horizontal melodies without rapid chord changes. Keep the acoustic room open, unhurried and resonant; end quietly on a lingering quartal chord. Length: 30 seconds'
+	},
+	{
+		genre_id: 'souljazz', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Soul jazz, Genre: Jazz, Instruments: Organ, Tenor saxophone, Electric guitar, Drums. A swinging late-1950s soul jazz organ trio at 116 BPM in an intimate club room. Warm tonewheel organ swirls through a rotary speaker, carrying both the walking bass line and sustained gospel seventh chords while tenor saxophone plays a bluesy riff melody and clean hollow-body guitar comps lightly over a shuffling backbeat. Keep the low end rich and buoyant; end on a ringing organ chord. Length: 30 seconds'
+	},
+	{
+		genre_id: 'postpunk', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Post-punk, Genre: Rock, Instruments: Bass guitar, Electric guitar, Drums, Synthesizer. A taut late-1970s British post-punk instrumental at 134 BPM. A prominent, slightly chorus-tinted bass guitar drives a relentless melodic eighth-note hook while bright, angular electric guitar stabs cut across stark empty space above crisp, echoing drums and a faint cold synth pad. Keep the production dry, spacious and tense with dub-influenced room depth; end abruptly on a clipped snare and bass note. Length: 30 seconds'
+	},
+	{
+		genre_id: 'shoegaze', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Shoegaze, Genre: Alternative rock, Instruments: Electric guitar, Effects pedals, Bass guitar, Drums. A hazy early-1990s shoegaze instrumental at 110 BPM. Layered electric guitars drenched in thick fuzz, shimmering chorus and cavernous reverse reverb fuse into a gliding wall of sustained major-seventh chords, anchored by a steady, warm bass and a hypnotic driving drum groove. Blend the bright guitar wash into one lush, enveloping stereo cloud with soft attack; end drifting into a glowing reverb tail. Length: 30 seconds'
+	},
+	{
+		genre_id: 'thrash', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Thrash metal, Genre: Heavy metal, Instruments: Distorted electric guitar, Bass guitar, Drums. A ferocious early-1980s thrash metal instrumental at 196 BPM. Razor-tight double-tracked guitars hammer a fast palm-muted chromatic riff on the lowest string with aggressive alternate picking, locked to clanking bass guitar and relentless double-kick drums with snappy snare hits. Keep the mix dry, cutting and precise with tight low-end punch and no muddy reverb; end on a sudden, sharp unison power-chord stop. Length: 30 seconds'
+	},
+	{
+		genre_id: 'doom', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Doom metal, Genre: Heavy metal, Instruments: Distorted electric guitar, Bass guitar, Drums. A heavy, crushing mid-1980s doom metal instrumental at 68 BPM. Low downtuned electric guitar and thick bass push saturated fuzz power chords through a massive amplifier, ringing out across wide empty bars while sparse half-time drums strike a booming kick on beat one and a cavernous snare on beat three. Preserve brooding weight, dark sustain and natural room decay; end on a long fading low chord. Length: 30 seconds'
+	},
+	{
+		genre_id: 'dubstep', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Dubstep, Instruments: Synthesizer, Sampler, Drum machine, Sequencer. A dark early-2000s South London dubstep instrumental at 140 BPM in a sparse half-time groove. A crisp kick anchors beat one and a lone echoing snare cracks on beat three, leaving vast dark space for deep, undulating sub-bass and eerie minor-key synth plucks trailing into dub tape delay. Focus on sound-system low-end weight and restrained shuffling hi-hats rather than harsh maximalist distortion; end on a lone echo tail over sub decay. Length: 30 seconds'
+	},
+	{
+		genre_id: 'boombap', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Boom bap, Genre: Hip-hop, Instruments: Sampler, Drum machine, Piano, Electric bass. A gritty 1990s East Coast boom bap beat at 92 BPM. A punchy acoustic-style kick and a cracking, dry snare anchor a head-nodding groove built around chopped warm jazz piano chords, subtle muted horn stabs and a deep round bass line with gentle vinyl dust. Keep the 12-bit sampler texture crisp, raw and roomy with steady swung quantization; end cleanly on the final snare hit. Length: 30 seconds'
+	},
+	{
+		genre_id: 'neosoul', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Neo-soul, Genre: Soul, Instruments: Electric piano, Electric bass, Drums, Electric guitar. A warm, intimate 1990s neo-soul groove at 84 BPM with a loose behind-the-beat pocket. Lush electric piano plays extended ninth and minor-seventh chords with gentle tremolo over a round, melodic bass guitar, crisp dry live drums with unquantized swing and subtle clean guitar swells. Keep the recording rich, analog and unhurried with space for an imagined voice; end softly on a sustained ninth chord. Length: 30 seconds'
+	},
+	{
+		genre_id: 'boogiewoogie', sample_id: 'main', seconds: 30, steps: 8,
+		text: 'TrackType: Music, VocalType: Instrumental, Genre: Boogie-woogie, Genre: Blues, Instruments: Piano. An energetic 1920s solo boogie-woogie piano instrumental at 136 BPM on a lively, slightly weathered upright piano. The left hand rolls a relentless, swung eight-to-the-bar bass ostinato across a twelve-bar blues while the right hand answers with sparkling syncopated chord stabs, blue-note riffs and brisk tremolos. Capture authentic wooden room resonance and crisp percussive hammer attack; end brightly with a classic cascading blues turnaround. Length: 30 seconds'
 	}
 ];
 
