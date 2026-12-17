@@ -15,6 +15,15 @@ const bluesLineage = [
 		core: ['Electric guitar', 'Harmonica', 'Voice'], optional: ['Piano', 'Drums', 'Upright bass'], techniques: ['Amplified harp', 'Stop time'], traits: ['Electric blues', 'Band interplay'],
 		landmark: { title: 'Hoochie Coochie Man', artist: 'Muddy Waters', year: '1954', note: 'Count through the gaps after the band accents; the voice carries the pulse across them.' },
 		study: { title: 'Juke', artist: 'Little Walter', year: '1952', note: 'Tap the shuffle while following the changing lengths of the harmonica phrases.' }
+	},
+	{
+		file: 61, id: 'boogiewoogie', name: 'Boogie-woogie', short: 'Boogie', aliases: ['boogie woogie', 'barrelhouse piano'], wiki: 'Boogie-woogie', parent: 'blues', family: 'blues', date: '1910s–1920s', place: 'Texas & Chicago, US',
+		influences: [],
+		shift: 'Boogie-woogie translated the twelve-bar blues onto solo piano for loud dance halls. The left hand drives a rolling, unbroken eight-to-the-bar bass figure while the right hand plays syncopated chords, riffs and tremolos.',
+		core: ['Piano'], optional: ['Upright bass', 'Drums', 'Voice'],
+		techniques: ['Eight-to-the-bar bass', 'Left-hand ostinato', 'Right-hand tremolos'], traits: ['Dance music', 'Piano-led'],
+		landmark: { title: 'Honky Tonk Train Blues', wiki: 'Honky_Tonk_Train_Blues', artist: 'Meade Lux Lewis', artistWiki: 'Meade_Lux_Lewis', year: '1927', note: 'Hear the relentless repeating bass figure push forward like a locomotive underneath the shifting right-hand chords.' },
+		study: { title: 'Pinetop’s Boogie Woogie', artist: 'Pinetop Smith', year: '1928', note: 'Play the swung left-hand bass pattern evenly by itself before adding short right-hand hits on the offbeats.' }
 	}
 ];
 
