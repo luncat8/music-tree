@@ -82,6 +82,45 @@ const rockLineage = [
 		traits: ['Composed', 'Riff-led'],
 		landmark: { title: '40 Rods to the Hogshead', wiki: '40_Rods_to_the_Hogshead', artist: 'Don Caballero', artistWiki: 'Don_Caballero', year: '1995', note: 'Pick one instrument and count its figure through the riff. Each player returns at a different point.' },
 		study: { title: 'Elvis', artist: 'Bastro', year: '1989', note: 'Clap one bar of the riff while listening. When you can keep it, add the guitar line on top.' }
+	},
+	{
+		file: 54, id: 'postpunk', name: 'Post-punk', aliases: ['post punk'], wiki: 'Post-punk', parent: 'punk', family: 'rock', date: 'Late 1970s', place: 'United Kingdom & US',
+		influences: [['dub', 'Borrowed stark studio space, prominent bass lines and dry echoing drums from Jamaican dub mixes.']],
+		shift: 'Post-punk kept punk’s DIY independence but traded barre-chord bluster for tension, rhythm and negative space. A driving melodic bass often carries the hook while bright, angular guitar scratches across the gaps.',
+		core: ['Bass guitar', 'Electric guitar', 'Drums', 'Voice'], optional: ['Synthesizer', 'Effects pedals', 'Drum machine'],
+		techniques: ['Bass-led melodies', 'Angular guitar stabs', 'Sparse arrangement'], traits: ['DIY', 'Bass-led'],
+		landmark: { title: 'Transmission', artist: 'Joy Division', artistWiki: 'Joy_Division', year: '1979', note: 'Follow the insistent eighth-note bass line; the guitar waits to enter with clipped accents.' },
+		study: { title: 'Damaged Goods', wiki: 'Damaged_Goods_(song)', artist: 'Gang of Four', artistWiki: 'Gang_of_Four_(band)', year: '1978', note: 'Mute the strings cleanly right after each guitar stab so the bass and drums own the empty space.' }
+	},
+	{
+		file: 55, id: 'shoegaze', name: 'Shoegaze', aliases: ['shoegazing'], wiki: 'Shoegaze', parent: 'altrock', family: 'rock', date: 'Late 1980s–early 1990s', place: 'United Kingdom & Ireland',
+		influences: [
+			['psyc', 'Inherited swirling fuzz, drone-like harmony and studio-shaped layers of guitar texture.'],
+			['postpunk', 'Drew on chorus-drenched guitar tones and cavernous reverb from 1980s independent bands.']
+		],
+		shift: 'Shoegaze stacked fuzz, chorus, delay and reverse reverb until guitars fused into a shimmering, continuous wall of sound. Melodic vocals sit deep inside the mix like another texture rather than out in front.',
+		core: ['Electric guitar', 'Effects pedals', 'Bass guitar', 'Drums'], optional: ['Voice', 'Second guitar', 'Keyboards'],
+		techniques: ['Glide guitar', 'Layered fuzz and reverb', 'Buried vocals'], traits: ['Atmospheric', 'Effects-heavy'],
+		landmark: { title: 'Only Shallow', wiki: 'Only_Shallow', artist: 'My Bloody Valentine', artistWiki: 'My_Bloody_Valentine_(band)', year: '1991', note: 'Hear how the distorted guitars blur into one swaying chord cloud while the drums hold a simple anchor.' },
+		study: { title: 'Alison', artist: 'Slowdive', artistWiki: 'Slowdive', year: '1993', note: 'Let open suspended and major-seventh chords ring smoothly into one another without rushing the changes.' }
+	},
+	{
+		file: 56, id: 'thrash', name: 'Thrash metal', short: 'Thrash', aliases: ['thrash'], wiki: 'Thrash_metal', parent: 'metal', family: 'rock', date: 'Early 1980s', place: 'United States & Germany',
+		influences: [['punk', 'Injected hardcore punk’s breakneck speed, tight aggression and short, biting phrasing into metal.']],
+		shift: 'Thrash metal accelerated heavy metal’s riffs with punk’s velocity and razor-sharp precision. Rapid palm-muted picking on the lowest string, jagged tempo shifts and double-kick drums replace slower, bluesier grooves.',
+		core: ['Electric guitar', 'Bass guitar', 'Drums', 'Voice'], optional: ['Second guitar'],
+		techniques: ['Fast palm muting', 'Alternate picking', 'Double-kick gallop'], traits: ['Fast', 'Distorted', 'Riff-led'],
+		landmark: { title: 'Master of Puppets', wiki: 'Master_of_Puppets_(song)', artist: 'Metallica', artistWiki: 'Metallica', year: '1986', note: 'Listen to the tight chromatic downward riff driven by even downstrokes and locked-in drum accents.' },
+		study: { title: 'Seek & Destroy', artist: 'Metallica', artistWiki: 'Metallica', year: '1983', note: 'Practice the main muted low-string riff slowly until every pick stroke lands dead on the beat, then raise tempo.' }
+	},
+	{
+		file: 57, id: 'doom', name: 'Doom metal', short: 'Doom', aliases: ['doom'], wiki: 'Doom_metal', parent: 'metal', family: 'rock', date: 'Mid-1980s', place: 'United States & Europe',
+		influences: [['psyc', 'Carried heavy fuzz tone, slow hypnotic repetition and long brooding sections into downtuned metal.']],
+		shift: 'Doom metal took the slowest, darkest side of early heavy metal and stretched it even further. Heavily downtuned guitars ring through thick fuzz while sparse half-time drums let every chord hang and decay.',
+		core: ['Electric guitar', 'Bass guitar', 'Drums'], optional: ['Voice', 'Effects pedals', 'Organ'],
+		techniques: ['Low downtuning', 'Sustained fuzz chords', 'Half-time drums'], traits: ['Distorted', 'Slow', 'Riff-led'],
+		landmark: { title: 'Solitude', artist: 'Candlemass', artistWiki: 'Candlemass_(band)', year: '1986', note: 'Count the wide space between each snare hit and hear how long the heavy power chords sustain across the bar.' },
+		study: { title: 'Dragonaut', artist: 'Sleep', artistWiki: 'Sleep_(band)', year: '1992', note: 'Lock the bass and guitar tightly on the slow rolling riff and let the sustain carry the weight without filling rests.' }
 	}
 ];
 
