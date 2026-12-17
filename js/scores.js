@@ -327,6 +327,100 @@ const patternScores = {
 		lead: [62, 65, 69, 65, 62, 65, 69, 72, 62, 65, 69, 65, 64, 67, 71, 74],
 		bass: [38, 0, 38, 0, 38, 0, 38, 0, 36, 0, 36, 0, 43, 0, 43, 0],
 		chords: [[0, 3.8, 50, 53, 57, 62], [4, 3.8, 48, 52, 55, 60]]
+	},
+	cooljazz: {
+		name: 'Restrained Bbmaj7', bpm: 108, swing: true, voice: 'triangle',
+		drums: { kicks: [0, 4], snares: [1, 3, 5, 7] },
+		guide: 'A relaxed Bbmaj9–Gm7–Cm7–F9 cycle leaves open air around the melody. The light kick on beat one and steady snare sketch a brushed swing pulse rather than real brush timbre.',
+		lead: [0, 62, 65, 0, 69, 0, 67, 65, 0, 0, 67, 65, 62, 0, 60, 0],
+		bass: [46, 0, 43, 0, 41, 0, 40, 0, 39, 0, 43, 0, 41, 0, 45, 0],
+		chords: [[0, 1.8, 53, 57, 60, 62], [2, 1.5, 55, 58, 62], [4, 1.8, 55, 58, 60, 63], [6, 1.4, 57, 60, 63, 65]]
+	},
+	hardbop: {
+		name: 'Bluesy turnaround', bpm: 156, swing: true, voice: 'triangle',
+		drums: { kicks: [0, 2.5, 4, 6], snares: [1, 3, 5, 6.75, 7] },
+		guide: 'An F minor blues phrase swings hard over a walking bass and an extra late-bar snare accent. Short comped chords punch underneath the call-and-response melody.',
+		lead: [65, 0, 68, 70, 71, 70, 68, 0, 0, 65, 68, 72, 70, 68, 65, 0],
+		bass: [41, 0, 44, 0, 46, 0, 47, 0, 48, 0, 44, 0, 41, 0, 36, 0],
+		chords: [[0, .7, 56, 60, 63], [2.5, .5, 56, 58, 61], [4, .7, 56, 60, 63], [6, .8, 58, 60, 64]]
+	},
+	modaljazz: {
+		name: 'Dorian plane', bpm: 132, swing: true, voice: 'triangle',
+		drums: { kicks: [0, 4], snares: [1, 3, 5, 7] },
+		guide: 'Both bars remain inside a single D Dorian mode instead of racing through chord changes. Two stacked fourths answer a calm walking bass and a spacious top line.',
+		lead: [0, 0, 69, 0, 72, 0, 74, 76, 0, 0, 74, 0, 72, 69, 67, 0],
+		bass: [38, 0, 40, 0, 41, 0, 43, 0, 45, 0, 43, 0, 41, 0, 40, 0],
+		chords: [[2.5, .5, 52, 57, 62, 67], [3, 1.4, 50, 55, 60, 65], [6.5, .5, 52, 57, 62, 67], [7, .9, 50, 55, 60, 65]]
+	},
+	souljazz: {
+		name: 'Organ-trio groove', bpm: 116, swing: true, voice: 'sine',
+		drums: { kicks: [0, 2, 4, 6.5], snares: [1, 3, 5, 7] },
+		guide: 'Warm dominant-seventh chords sit over a swinging bass line and a gospel-tinged backbeat. Sine waves suggest the round sustain of a tonewheel organ without rotary-speaker modulation.',
+		lead: [0, 65, 68, 70, 0, 68, 65, 61, 0, 65, 68, 70, 73, 70, 68, 0],
+		bass: [46, 0, 48, 0, 50, 0, 46, 44, 39, 0, 43, 0, 41, 0, 44, 0],
+		chords: [[0, 1.6, 56, 58, 62, 65], [2, 1.4, 56, 58, 62, 65], [4, 1.6, 55, 58, 61, 63], [6, 1.5, 57, 60, 63, 65]]
+	},
+	postpunk: {
+		name: 'Bass-led drive', bpm: 134, swing: false, voice: 'square',
+		guide: 'Constant straight eighth notes in the bass carry the hook across a D minor figure. Clipped offbeat chord jabs and a sparse lead leave stark space between accents.',
+		lead: [0, 0, 69, 0, 0, 0, 65, 0, 0, 0, 72, 0, 0, 69, 64, 0],
+		bass: [38, 38, 45, 38, 43, 38, 41, 40, 38, 38, 48, 45, 43, 41, 40, 36],
+		chords: [[.5, .2, 62, 65, 69], [2.5, .2, 60, 64, 69], [4.5, .2, 62, 65, 69], [6.5, .2, 60, 64, 67]]
+	},
+	shoegaze: {
+		name: 'Gliding wall of chords', bpm: 110, swing: false, voice: 'sawtooth',
+		drums: { kicks: [0, 1.5, 2, 4, 5.5, 6], snares: [1, 3, 5, 7] },
+		guide: 'Sustained major-seventh chords hold for two full beats each under a drifting upper line. The sawtooth waves sketch the dense harmony without synthesizing fuzz or reverse-reverb pedals.',
+		lead: [71, 0, 0, 75, 73, 0, 0, 71, 68, 0, 0, 71, 66, 0, 0, 0],
+		bass: [40, 0, 40, 40, 37, 0, 37, 37, 33, 0, 33, 33, 35, 0, 35, 35],
+		chords: [[0, 1.9, 52, 56, 59, 63], [2, 1.9, 49, 52, 56, 59], [4, 1.9, 52, 57, 61, 64], [6, 1.9, 54, 59, 63, 66]]
+	},
+	thrash: {
+		name: 'Phrygian gallop', bpm: 196, swing: false, voice: 'sawtooth',
+		drums: { kicks: [0, .5, 2, 2.5, 4, 4.5, 6, 6.5], snares: [1, 3, 5, 7] },
+		guide: 'Rapid paired kicks push a low E pedal riff accented by the flat second and tritone. Unison bass and lead lock onto the fast straight-eighth pulse.',
+		lead: [40, 40, 41, 40, 40, 43, 40, 41, 40, 40, 46, 40, 45, 40, 43, 41],
+		bass: [28, 28, 29, 28, 28, 31, 28, 29, 28, 28, 34, 28, 33, 28, 31, 29],
+		chords: [[0, .4, 40, 47], [1, .4, 41, 48], [2.5, .4, 43, 50], [5, .4, 46, 53], [6, .4, 45, 52], [7, .4, 43, 50]]
+	},
+	doom: {
+		name: 'Crushing half-time', bpm: 68, swing: false, voice: 'sawtooth',
+		drums: { kicks: [0, 3.5, 4], snares: [2, 6] },
+		guide: 'Low downtuned power chords ring across two full beats while the snare strikes only on beat three. The wide spacing gives the slow descending figure its heavy crawl.',
+		lead: [36, 0, 0, 0, 42, 0, 41, 0, 39, 0, 0, 0, 38, 0, 36, 0],
+		bass: [24, 0, 0, 0, 30, 0, 29, 0, 27, 0, 0, 0, 26, 0, 24, 0],
+		chords: [[0, 1.9, 36, 43, 48], [2, 1.8, 42, 49, 54], [4, 1.9, 39, 46, 51], [6, 1.8, 38, 45, 50]]
+	},
+	dubstep: {
+		name: 'Half-step sub drop', bpm: 140, swing: false, voice: 'sine',
+		drums: { kicks: [0, 3.5, 4, 6.75], snares: [2, 6] },
+		guide: 'At 140 BPM the single snare on beat three creates a spacious half-time pulse. Deep sub-bass notes and a fading chord repeat sketch the layout without real LFO wobble filtering.',
+		lead: [0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 0, 75, 0],
+		bass: [29, 0, 0, 0, 0, 0, 32, 0, 29, 0, 0, 0, 27, 0, 25, 0],
+		chords: [[0, 1.2, 53, 56, 60], [2, .25, 60, 63, 68], [2.75, .15, 63, 68], [6, .25, 58, 63, 67]]
+	},
+	boombap: {
+		name: 'Dusty head-nod', bpm: 92, swing: false, voice: 'triangle',
+		drums: { kicks: [0, 1.75, 2.5, 4, 6.5], snares: [1, 3, 5, 7] },
+		guide: 'Syncopated kicks tuck in around firm snares on beats two and four. Short minor-seventh chord chops and a sparse motif sketch a sliced jazz-record loop.',
+		lead: [0, 0, 72, 0, 0, 71, 69, 0, 0, 0, 69, 0, 0, 67, 64, 0],
+		bass: [33, 0, 0, 33, 0, 36, 0, 0, 38, 0, 0, 38, 0, 40, 0, 0],
+		chords: [[0, .45, 57, 60, 64, 67], [1.75, .35, 57, 60, 64, 67], [4, .45, 53, 57, 60, 64], [6.5, .4, 52, 56, 59, 62]]
+	},
+	neosoul: {
+		name: 'Swung ninth chords', bpm: 84, swing: true, voice: 'sine',
+		drums: { kicks: [0, 2.5, 4, 5.75], snares: [1, 3, 5, 7] },
+		guide: 'Swung offbeat kicks lean loosely into warm C minor ninth and F minor seventh chords. The sine-wave study sketches the relaxed pocket and extended harmony without real micro-timing drag.',
+		lead: [0, 67, 70, 0, 74, 72, 0, 0, 0, 70, 67, 0, 63, 67, 0, 0],
+		bass: [36, 0, 0, 39, 0, 43, 0, 0, 41, 0, 0, 44, 0, 43, 39, 0],
+		chords: [[0, 1.8, 51, 55, 58, 62], [2.5, 1.3, 53, 56, 60, 63], [4, 1.8, 56, 60, 63, 67], [6, 1.5, 55, 58, 62, 65]]
+	},
+	boogiewoogie: {
+		name: 'Eight-to-the-bar bass', bpm: 136, swing: true, voice: 'triangle',
+		guide: 'A rolling swung left-hand bass climbs and falls continuously in C7 while short right-hand chords punch above it. Traditional boogie-woogie is solo piano; the light drums simply hold the pulse.',
+		lead: [64, 67, 0, 67, 70, 67, 64, 0, 64, 67, 72, 67, 70, 67, 64, 0],
+		bass: [36, 36, 40, 40, 43, 43, 45, 43, 36, 40, 43, 45, 46, 45, 43, 40],
+		chords: [[0, .4, 52, 55, 58], [1.5, .35, 52, 55, 58], [3, .4, 53, 57, 60], [4, .4, 52, 55, 58], [5.5, .35, 52, 55, 58], [7, .4, 52, 55, 58]]
 	}
 };
 
